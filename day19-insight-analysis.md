@@ -1,7 +1,7 @@
 # Phân tích Insight và Định hướng giải pháp — Case 5
 > Trạng thái: DRAFT
 
-**Trạng thái đồng bộ:** Phần Evidence Continuity trong [Three-option Design Sheet](three-option-design-sheet.md#1-evidence-continuity) là bản tham chiếu cho insight, giả thuyết và ẩn số ngày 19. Giả thuyết là **PROPOSED — PENDING TEAM REVIEW**; Gate 1 chưa PASS. Các hướng giải pháp và option bên dưới là ý tưởng đang khám phá, chưa được nhóm chốt và chưa phải nội dung đã thống nhất trong Design Sheet.
+**Trạng thái đồng bộ:** [Insight & Problem — bản chốt](day19-insight-problem-final.md) là nguồn chính cho insight, Hypothesis Problem và ẩn số ngày 19; nếu có chỗ lệch thì lấy bản chốt làm chuẩn. Bản chốt đang chờ hai thành viên xác nhận; Gate 1 chưa PASS. Các hướng giải pháp ở mục 7–9 là tư liệu thảo luận; bản nháp option nằm trong [Three-option Design Sheet](three-option-design-sheet.md#3-three-solution-options).
 
 Nguồn evidence: transcript phỏng vấn P01 và P02 ngày 01/12/2026 trong [repository ngày 17](https://github.com/Dunnguyn/K5-Track1-Day17-NguyenThiThuyDung). Các mốc thời gian như (02:31) là mốc trong transcript tương ứng.
 
@@ -23,14 +23,19 @@ Mẫu chỉ có 2 người tham gia. Transcript Whisper cần đối chiếu v�
 - [Evidence] Tìm bằng từ khóa "báo cáo" không ra *"vì mình chỉ gửi ảnh mà không ghi nội dung"* (02:31). Mất 5–7 phút mới tìm được ảnh (04:01).
 - [Evidence] P01 lưu rải rác ở Zalo, ghi chú điện thoại và ảnh chụp, có lúc quên luôn đã lưu một việc (04:18).
 - [Evidence] Lưu trong ngày thì tìm nhanh. Khó là khi lưu liên tục nhiều thứ trong vài ngày, hoặc *"nhớ nội dung đại khái nhưng không nhớ đã lưu ở đâu"* (04:47).
+- [Phản chứng] P02 tìm ghi chú đã ghim *"chưa đến 10 giây"* và nói *"không gặp khó khăn trong việc tìm lại ghi chú"* (03:48, 04:37). Insight này chỉ có ở một người.
 
 ### Insight 2: Tìm được chưa có nghĩa là dùng được ngay. Người dùng không chắc thông tin còn đúng, nên phải kiểm tra lại và cập nhật bằng tay
 
-- [Evidence] P01 tìm được ảnh nhưng không chắc yêu cầu có bị thay đổi không, nên phải nhắn hỏi bạn cùng nhóm và chờ khoảng 15 phút (03:17, 04:01).
+- [Evidence] P01 tìm được ảnh nhưng không chắc yêu cầu có bị thay đổi không *"vì hôm đó bác sĩ có nhắc thêm một lần"*, nên phải nhắn hỏi bạn cùng nhóm và chờ khoảng 15 phút (03:17, 04:01).
 - [Evidence] P02 tìm ghi chú dưới 10 giây, nhưng không nhớ đã cập nhật giờ bay mới chưa nên phải mở email đối chiếu (03:00).
+- [Evidence] P02 đặt giờ bay và giờ thi vào báo thức, tách khỏi ghi chú (02:19).
 - [Evidence] P02 mất 10–15 phút sửa các mục liên quan và nhắn lại cho bạn, nhưng vẫn quên xóa báo thức cũ nên dậy sớm khoảng 1 tiếng (03:23, 03:48).
 - [Evidence] P02: *"khi một việc thay đổi thì mình phải tự nhớ xem còn những việc nào liên quan cần sửa theo"* (04:37).
-- Cả hai đều kể đã kiểm tra thông tin qua người hoặc nguồn khác, với lý do khác nhau. Chưa có cơ sở kết luận cùng một nguyên nhân hoặc P01 gặp cùng vấn đề cập nhật với P02.
+- Cả hai đều kể đã kiểm tra thông tin qua người hoặc nguồn khác, với lý do khác nhau. Chưa có cơ sở kết luận cùng một nguyên nhân hoặc P01 gặp cùng vấn đề cập nhật với P02:
+  - [Suy luận] P01: thay đổi đến **bằng lời** từ bác sĩ, không nằm trong nguồn nào đã lưu. AI chỉ đọc nguồn đã lưu thì không phát hiện được.
+  - [Suy luận] P02: thay đổi **có nằm trong email**, nhưng ghi chú và báo thức không được sửa theo. AI đối chiếu nguồn có thể phát hiện trường hợp này.
+  - Phần "sửa các mục liên quan và để sót nhắc việc cũ" chỉ dựa trên P02.
 
 ### Insight 3: Tính nhanh và đơn giản được hai người nhắc đến
 
@@ -95,8 +100,10 @@ Giới hạn: P01 vẫn nộp đúng hạn (04:01); transcript không xác nhậ
 
 ## 5. Điểm tựa cho prototype và ẩn số
 
-- **Insight đề xuất làm điểm tựa:** Tìm lại ghi chú nhanh không đồng nghĩa việc kiểm tra và cập nhật thông tin liên quan khi có thay đổi là thuận tiện. Đây là diễn giải từ P02; P01 cũng kiểm tra thông tin nhưng vì lý do khác.
-- **Hypothesis Problem ngày 19 — PROPOSED — PENDING TEAM REVIEW:** Khi thông tin của một việc đã ghi thay đổi, người đang theo dõi nhiều việc học hoặc công việc có thể gặp khó khi kiểm tra và cập nhật các thông tin liên quan bởi vì họ phải tự nhớ và đối chiếu những mục cần sửa, dẫn đến tốn thời gian cập nhật và có thể để lại thông tin hoặc nhắc việc cũ.
+Bản chốt của mục này nằm ở [Insight & Problem — bản chốt](day19-insight-problem-final.md#3-ba-insight-đã-chốt).
+
+- **Insight làm điểm tựa:** Insight 2 — tìm lại được không đồng nghĩa việc kiểm tra và cập nhật thông tin liên quan khi có thay đổi là thuận tiện. Insight 1 là bối cảnh; Insight 3 là cân nhắc thiết kế.
+- **Hypothesis Problem ngày 19 — FINAL DRAFT, chờ hai thành viên xác nhận:** Khi thông tin của một việc đã ghi thay đổi hoặc người dùng không chắc nó còn đúng, người đang theo dõi nhiều việc học hoặc công việc có thể gặp khó khi kiểm tra và cập nhật thông tin đó cùng các mục liên quan (hạn, lịch, nhắc việc), bởi vì họ phải tự nhớ những mục cần sửa và tự đối chiếu với nguồn khác hoặc hỏi người khác, dẫn đến tốn thời gian cập nhật và có thể để lại thông tin hoặc nhắc việc cũ.
 - **Ẩn số chính:** Khi được đặt trong tình huống thông tin thay đổi, tester có nhận biết, kiểm tra và quyết định cập nhật các mục liên quan với sự hỗ trợ của prototype như thế nào; họ có phát hiện và xử lý thông tin cũ không?
 - **Cân nhắc thiết kế chưa chốt:** Tính nhanh và đơn giản từ Insight 3 đáng kiểm tra; chưa đủ bằng chứng để áp đặt prototype không được thêm bất kỳ thao tác nào.
 - **Still Unproven:** Tần suất, mức ảnh hưởng, nguyên nhân ở các bối cảnh khác và hiệu quả giải pháp; hai phiên thử không chứng minh hiệu quả phổ quát. Các câu hỏi về độ tin cậy AI và tìm ảnh là câu hỏi phụ có thể xem xét, chưa thay thế ẩn số chính.
@@ -147,7 +154,7 @@ Các ý tưởng trong mục 7–9 được giữ làm tư liệu thảo luận.
 | Nhắc việc trên web kém tin cậy | Thông báo của web trên điện thoại yếu, nhất là iPhone. P02 dựa vào báo thức của máy. | Nhắc qua kênh người dùng đã quen |
 | Note thủ công trùng với Notes | P02 đã hài lòng với Notes (04:37) | Không biến web thành thêm một app ghi chú. Chỉ cho sửa hoặc ghi thêm vào việc AI đã gom. |
 | Chỉ gom ảnh | Thông tin của P02 nằm ở chữ (Notes, email), không phải ảnh (01:53, 03:00) | Gom **cả ảnh và chữ** |
-| Quyền riêng tư | Đọc tin nhắn, email và ảnh cá nhân; P01 đang thực tập ở bệnh viện nên ảnh có thể chứa thông tin bệnh nhân | Phạm vi quyền hẹp. Cho xóa ảnh cùng phần chữ một lúc. Nói rõ dữ liệu được lưu ở đâu. |
+| Quyền riêng tư | Đọc tin nhắn, email và ảnh cá nhân; ảnh chụp trong môi trường thực tập (P01 01:07) có thể chứa thông tin của người khác | Phạm vi quyền hẹp. Cho xóa ảnh cùng phần chữ một lúc. Nói rõ dữ liệu được lưu ở đâu. |
 
 ### 7.4 Chuyển ảnh sang chữ, gắn với ảnh gốc
 
@@ -204,7 +211,9 @@ Chỉ đặt rule thì chưa đủ, vì AI có thể không biết là mình thi
 
 ### 7.7 Hẹn lịch gắn với việc
 
-[Suy luận] Đây là chỗ khác biệt rõ nhất so với Notes hay Notion: **lời nhắc gắn với việc**, nên khi sửa giờ của việc thì lời nhắc tự đổi theo. Kết hợp với việc **cảnh báo khi các nguồn lệch nhau**, tính năng này giải quyết trực tiếp Insight 2, nơi P02 quên xóa báo thức cũ (03:23, 03:48).
+[Suy luận] Đây là chỗ khác biệt rõ nhất so với Notes hay Notion: **lời nhắc gắn với việc**, nên khi sửa giờ của việc thì lời nhắc tự đổi theo. Kết hợp với việc **cảnh báo khi các nguồn lệch nhau**, tính năng này giải quyết trực tiếp Insight 2, nơi P02 đặt báo thức tách khỏi ghi chú (02:19) rồi quên xóa báo thức cũ (03:23, 03:48).
+
+Giới hạn: chỉ dựa trên evidence của P02. Tính năng này không giúp được trường hợp như P01, nơi thay đổi đến bằng lời (03:17).
 
 ## 8. Rủi ro khả thi kỹ thuật
 
@@ -225,7 +234,7 @@ Cách thay thế có thể dùng:
 
 ## 9. Gợi ý ba option A/B/C
 
-[Suy luận, chưa chốt] Các gợi ý dưới đây đề xuất dùng chung bối cảnh, dữ liệu và giao diện cơ bản (70%) và thay đổi mức tự chủ của AI. Chưa xác định chúng tạo thành ba option có ý nghĩa hoặc phù hợp với ẩn số chính về cập nhật thông tin; các option trong [Three-option Design Sheet](three-option-design-sheet.md) vẫn là TBD.
+[Suy luận, chưa chốt] Các gợi ý dưới đây đề xuất dùng chung bối cảnh, dữ liệu và giao diện cơ bản (70%) và thay đổi mức tự chủ của AI. Bảng dưới là gợi ý ban đầu. Bản nháp đã điều chỉnh theo ẩn số chính về cập nhật thông tin (AI tự cập nhật / AI đề xuất, người duyệt / người dùng tự hỏi; cùng dữ liệu D1–D6 và cùng nhiệm vụ) nằm trong [Three-option Design Sheet, mục 3–11](three-option-design-sheet.md#3-three-solution-options) và đang chờ nhóm duyệt.
 
 | | Option A: AI tự làm | Option B: AI đề xuất, người duyệt | Option C: Người dùng tự hỏi |
 |---|---|---|---|
@@ -240,7 +249,9 @@ Cách thay thế có thể dùng:
 
 ## 10. Cần quan sát ở buổi thử ngày 19
 
-Nhiệm vụ dự kiến cần tập trung vào tình huống thông tin của một việc thay đổi và việc kiểm tra, cập nhật các mục liên quan. Các câu hỏi dưới đây là gợi ý khám phá bổ sung, chưa phải test script đã chốt.
+Nhiệm vụ dự kiến tập trung vào tình huống thông tin của một việc thay đổi và việc kiểm tra, cập nhật các mục liên quan. Câu nhiệm vụ nháp (giống nhau cho ba option): *"Hãy chuẩn bị cho mấy ngày tới: biết chắc mình phải làm gì, hạn và giờ nào là đúng, và nhắc việc của mình đã đúng chưa."* Các câu hỏi dưới đây là gợi ý khám phá bổ sung, chưa phải test script đã chốt.
+
+- Tester có phát hiện hạn và giờ đã thay đổi không? Có xử lý nhắc việc cũ không?
 
 - Người dùng có mở ảnh hoặc tin nhắn gốc để kiểm tra danh sách AI tạo ra không?
 - Họ có sửa phần chữ hoặc hạn chót AI đọc được không?
