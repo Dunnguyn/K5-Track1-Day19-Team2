@@ -3,22 +3,26 @@
 
 ## 1. Evidence Continuity
 
-- Case kế thừa ngày 17: TBD
-- Insight Summary tham chiếu: TBD
-- Insight được chọn làm điểm tựa: TBD
-- Bằng chứng nguyên văn: TBD
-- Nguồn bằng chứng: TBD
-- Hypothesis Problem ngày 17: TBD
-- Hypothesis Problem khóa ngày 19: TBD
-- Ẩn số cần kiểm chứng: TBD
+- **Case kế thừa ngày 17:** Case 5 — Ghi chú: Gom việc từ ghi chú. [Nguồn gốc](evidence/day17-hypothesis-problem.md).
+- **Insight Summary tham chiếu:** [Tổng hợp bằng chứng ngày 17](evidence/day17-insight-summary.md); nguồn gốc gồm README, Interview Record và transcript P01/P02 tại bản c8ebcd8.
+- **Insight đề xuất làm điểm tựa:** Tìm lại ghi chú nhanh không đồng nghĩa việc kiểm tra và cập nhật thông tin liên quan khi có thay đổi là thuận tiện. Đây là diễn giải từ trường hợp P02, chưa xác nhận phổ biến. P01 cũng kiểm tra thông tin nhưng vì lý do khác.
+- **Bằng chứng trực tiếp:** P02 nói “khi một việc thay đổi thì mình phải tự nhớ xem còn những việc nào liên quan cần sửa theo” (04:37); đã đối chiếu email, sửa lịch và quên xóa báo thức cũ (03:00–03:23). P01 tìm ảnh mất 5–7 phút và chờ xác nhận khoảng 15 phút (04:01).
+- **Bằng chứng trái chiều:** P02 tìm ghi chú được ghim trong vài giây và nói hậu quả không nghiêm trọng; P01 nói ghi mới trong ngày thường tìm nhanh và vẫn nộp đúng hạn. Không gộp thời gian cập nhật của P02 thành thời gian tìm kiếm.
+- **Hypothesis Problem ngày 17:** Người có nhiều việc học hoặc công việc cần theo dõi, khi ghi lại việc cần làm trong lúc bận, có thể lưu thông tin ở nhiều nơi và gặp khó khăn khi tìm lại hoặc theo dõi các việc đó. Điều này có thể khiến họ tốn thời gian kiểm tra lại, bỏ sót việc hoặc không nắm rõ thời hạn.
+- **Hypothesis Problem ngày 19 — PROPOSED — PENDING TEAM REVIEW:** Khi thông tin của một việc đã ghi thay đổi, người đang theo dõi nhiều việc học hoặc công việc có thể gặp khó khi kiểm tra và cập nhật các thông tin liên quan bởi vì họ phải tự nhớ và đối chiếu những mục cần sửa, dẫn đến tốn thời gian cập nhật và có thể để lại thông tin hoặc nhắc việc cũ.
+- **Hypothesis Problem khóa ngày 19:** TBD — chưa được nhóm phê duyệt.
+- **Ẩn số cần kiểm chứng bằng prototype:** Khi được đặt trong tình huống thông tin thay đổi, tester có nhận biết, kiểm tra và quyết định cập nhật các mục liên quan với sự hỗ trợ của prototype như thế nào; họ có phát hiện và xử lý thông tin cũ không? Hai phiên không chứng minh hiệu quả phổ quát.
+- **Lý do lựa chọn phạm vi:** Phạm vi cập nhật theo thay đổi bám sát trường hợp P02 và phần theo dõi của giả thuyết gốc, đồng thời tránh giả định mọi người đều khó tìm ghi chú. Chưa suy rộng rằng P01 có cùng vấn đề cập nhật hay xác định nguyên nhân chung.
 
 | Thành tố | Nội dung |
 | --- | --- |
-| Situation | TBD |
-| User | TBD |
-| Job | TBD |
-| Barrier | TBD |
-| Consequence | TBD |
+| Situation | Thông tin của một việc đã ghi thay đổi. |
+| User | Người đang theo dõi nhiều việc học hoặc công việc. |
+| Job | Kiểm tra và cập nhật các thông tin liên quan. |
+| Barrier | Có thể phải tự nhớ và đối chiếu những mục cần sửa. |
+| Consequence | Có thể tốn thời gian cập nhật và để lại thông tin hoặc nhắc việc cũ. |
+
+**Still Unproven:** Tần suất, mức độ ảnh hưởng, nguyên nhân trong các bối cảnh khác và hiệu quả của giải pháp chưa được chứng minh; transcript Whisper cần được đối chiếu bản ghi. Đề xuất chưa được thành viên kiểm tra hoặc duyệt. Gate 1 chưa PASS.
 
 Nguồn: [danh mục bằng chứng](evidence/README.md).
 
