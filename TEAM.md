@@ -1,5 +1,4 @@
 # Team2
-> Trạng thái: DRAFT
 
 - Case: Case 5 — Ghi chú: Gom việc từ ghi chú (AI Notes).
 - Hình thức: Nhóm 2 thành viên.

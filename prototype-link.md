@@ -1,5 +1,4 @@
 # Prototype Link
-> Trạng thái: DRAFT
 
 | Option | Tên phương án | Prototype URL | Source Code | Status |
 | --- | --- | --- | --- | --- |

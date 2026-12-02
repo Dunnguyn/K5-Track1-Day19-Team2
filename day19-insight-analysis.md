@@ -1,7 +1,7 @@
 # Phân tích Insight và Định hướng giải pháp — Case 5
 > Trạng thái: DRAFT
 
-**Trạng thái đồng bộ:** [Insight & Problem — bản chốt](day19-insight-problem-final.md) là nguồn chính cho insight, Hypothesis Problem và ẩn số ngày 19; nếu có chỗ lệch thì lấy bản chốt làm chuẩn. Bản chốt đang chờ hai thành viên xác nhận; Gate 1 chưa PASS. Các hướng giải pháp ở mục 7–9 là tư liệu thảo luận; bản nháp option nằm trong [Three-option Design Sheet](three-option-design-sheet.md#3-three-solution-options).
+**Trạng thái đồng bộ:** [Insight & Problem](day19-insight-problem-final.md) là nguồn chính cho insight, Hypothesis Problem và ẩn số ngày 19. Người dùng xác nhận nhóm đã thống nhất và đối chiếu thủ công; Gate 1 PASS. Các hướng giải pháp ở mục 7–9 là tư liệu thảo luận; baseline option nằm trong [Three-option Design Sheet](three-option-design-sheet.md#3-three-solution-options).
 
 Nguồn evidence: transcript phỏng vấn P01 và P02 ngày 01/12/2026 trong [repository ngày 17](https://github.com/Dunnguyn/K5-Track1-Day17-NguyenThiThuyDung). Các mốc thời gian như (02:31) là mốc trong transcript tương ứng.
 
@@ -11,7 +11,7 @@ Quy ước trong tài liệu:
 - **[Suy luận]**: diễn giải từ evidence, chưa được kiểm chứng.
 - **[Ý tưởng nhóm]**: đề xuất giải pháp của nhóm, không phải yêu cầu của người dùng.
 
-Mẫu chỉ có 2 người tham gia. Transcript Whisper cần đối chiếu với bản ghi âm. Không giả thuyết nào trong tài liệu này được coi là đã validated.
+Mẫu chỉ có 2 người tham gia. Nhóm đã đối chiếu
 
 ---
 
@@ -103,7 +103,7 @@ Giới hạn: P01 vẫn nộp đúng hạn (04:01); transcript không xác nhậ
 Bản chốt của mục này nằm ở [Insight & Problem — bản chốt](day19-insight-problem-final.md#3-ba-insight-đã-chốt).
 
 - **Insight làm điểm tựa:** Insight 2 — tìm lại được không đồng nghĩa việc kiểm tra và cập nhật thông tin liên quan khi có thay đổi là thuận tiện. Insight 1 là bối cảnh; Insight 3 là cân nhắc thiết kế.
-- **Hypothesis Problem ngày 19 — FINAL DRAFT, chờ hai thành viên xác nhận:** Khi thông tin của một việc đã ghi thay đổi hoặc người dùng không chắc nó còn đúng, người đang theo dõi nhiều việc học hoặc công việc có thể gặp khó khi kiểm tra và cập nhật thông tin đó cùng các mục liên quan (hạn, lịch, nhắc việc), bởi vì họ phải tự nhớ những mục cần sửa và tự đối chiếu với nguồn khác hoặc hỏi người khác, dẫn đến tốn thời gian cập nhật và có thể để lại thông tin hoặc nhắc việc cũ.
+- **Hypothesis Problem ngày 19 — TEAM CONFIRMED:** Khi thông tin của một việc đã ghi thay đổi hoặc người dùng không chắc nó còn đúng, người đang theo dõi nhiều việc học hoặc công việc có thể gặp khó khi kiểm tra và cập nhật thông tin đó cùng các mục liên quan (hạn, lịch, nhắc việc), bởi vì họ phải tự nhớ những mục cần sửa và tự đối chiếu với nguồn khác hoặc hỏi người khác, dẫn đến tốn thời gian cập nhật và có thể để lại thông tin hoặc nhắc việc cũ.
 - **Ẩn số chính:** Khi được đặt trong tình huống thông tin thay đổi, tester có nhận biết, kiểm tra và quyết định cập nhật các mục liên quan với sự hỗ trợ của prototype như thế nào; họ có phát hiện và xử lý thông tin cũ không?
 - **Cân nhắc thiết kế chưa chốt:** Tính nhanh và đơn giản từ Insight 3 đáng kiểm tra; chưa đủ bằng chứng để áp đặt prototype không được thêm bất kỳ thao tác nào.
 - **Still Unproven:** Tần suất, mức ảnh hưởng, nguyên nhân ở các bối cảnh khác và hiệu quả giải pháp; hai phiên thử không chứng minh hiệu quả phổ quát. Các câu hỏi về độ tin cậy AI và tìm ảnh là câu hỏi phụ có thể xem xét, chưa thay thế ẩn số chính.

@@ -1,5 +1,4 @@
 # Báo cáo nhóm — Team2
-> Trạng thái: DRAFT
 
 ## 1. Case của nhóm
 
