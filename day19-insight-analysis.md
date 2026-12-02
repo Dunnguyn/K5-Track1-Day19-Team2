@@ -1,21 +1,23 @@
 # Phân tích Insight và Định hướng giải pháp — Case 5
 > Trạng thái: DRAFT
 
+**Trạng thái đồng bộ:** Phần Evidence Continuity trong [Three-option Design Sheet](three-option-design-sheet.md#1-evidence-continuity) là bản tham chiếu cho insight, giả thuyết và ẩn số ngày 19. Giả thuyết là **PROPOSED — PENDING TEAM REVIEW**; Gate 1 chưa PASS. Các hướng giải pháp và option bên dưới là ý tưởng đang khám phá, chưa được nhóm chốt và chưa phải nội dung đã thống nhất trong Design Sheet.
+
 Nguồn evidence: transcript phỏng vấn P01 và P02 ngày 01/12/2026 trong [repository ngày 17](https://github.com/Dunnguyn/K5-Track1-Day17-NguyenThiThuyDung). Các mốc thời gian như (02:31) là mốc trong transcript tương ứng.
 
 Quy ước trong tài liệu:
 
-- **[Evidence]**: người dùng đã nói hoặc đã làm, có mốc transcript.
+- **[Evidence]**: lời người tham gia kể hoặc hành động được thuật lại trong phỏng vấn, có mốc transcript; không phải quan sát độc lập việc thực hiện.
 - **[Suy luận]**: diễn giải từ evidence, chưa được kiểm chứng.
 - **[Ý tưởng nhóm]**: đề xuất giải pháp của nhóm, không phải yêu cầu của người dùng.
 
-Mẫu chỉ có 2 người tham gia. Không giả thuyết nào trong tài liệu này được coi là đã validated.
+Mẫu chỉ có 2 người tham gia. Transcript Whisper cần đối chiếu với bản ghi âm. Không giả thuyết nào trong tài liệu này được coi là đã validated.
 
 ---
 
 ## 1. Ba insight chính
 
-### Insight 1: Ghi càng nhanh thì càng khó tìm lại, nhất là khi lưu bằng ảnh và để qua nhiều ngày
+### Insight 1: Cách lưu nhanh có thể ảnh hưởng việc tìm lại trong một số tình huống
 
 - [Evidence] P01 chụp yêu cầu báo cáo trên bảng rồi gửi vào Cloud Zalo, không đặt tiêu đề, không đặt nhắc (01:52, 02:12).
 - [Evidence] Tìm bằng từ khóa "báo cáo" không ra *"vì mình chỉ gửi ảnh mà không ghi nội dung"* (02:31). Mất 5–7 phút mới tìm được ảnh (04:01).
@@ -28,24 +30,25 @@ Mẫu chỉ có 2 người tham gia. Không giả thuyết nào trong tài liệ
 - [Evidence] P02 tìm ghi chú dưới 10 giây, nhưng không nhớ đã cập nhật giờ bay mới chưa nên phải mở email đối chiếu (03:00).
 - [Evidence] P02 mất 10–15 phút sửa các mục liên quan và nhắn lại cho bạn, nhưng vẫn quên xóa báo thức cũ nên dậy sớm khoảng 1 tiếng (03:23, 03:48).
 - [Evidence] P02: *"khi một việc thay đổi thì mình phải tự nhớ xem còn những việc nào liên quan cần sửa theo"* (04:37).
-- Đây là điểm duy nhất **lặp lại ở cả hai người**, dù lý do khác nhau.
+- Cả hai đều kể đã kiểm tra thông tin qua người hoặc nguồn khác, với lý do khác nhau. Chưa có cơ sở kết luận cùng một nguyên nhân hoặc P01 gặp cùng vấn đề cập nhật với P02.
 
-### Insight 3: Ghi nhanh, không phải thiết lập gì là điều kiện người dùng không đánh đổi
+### Insight 3: Tính nhanh và đơn giản được hai người nhắc đến
 
 - [Evidence] P01 chọn Zalo vì *"ngày nào cũng dùng, thao tác nhanh, không cần mở thêm ứng dụng khác"* (01:52).
 - [Evidence] P02 dùng Notes vì *"đơn giản… không cần điền nhiều thông tin"* (04:37).
 - [Evidence] P02 từng dùng Notion rồi quay về Notes *"vì thấy mất công thiết lập"*. P02 chỉ cần quản lý chi tiết vào những đợt lịch dày (05:01).
+- [Suy luận] Giảm thao tác và thiết lập là hướng cần xem xét; chưa có bằng chứng xác định đây là điều kiện không thể đánh đổi.
 
 ## 2. Pain point
 
 | # | Pain point | Người | Chi phí hoặc hệ quả | Nguồn |
 |---|---|---|---|---|
-| 1 | Ảnh không có chữ nên tìm bằng từ khóa không ra | P01 | 5–7 phút lục ảnh | 02:31, 04:01 |
+| 1 | Ảnh được gửi không kèm nội dung chữ nên tìm bằng từ khóa không ra | P01 | 5–7 phút tìm ảnh | 02:31, 04:01 |
 | 2 | Lưu rải rác nhiều nơi, quên đã lưu ở đâu hoặc đã lưu chưa | P01 | Chưa đo được | 04:18, 04:47 |
 | 3 | Không chắc thông tin đã lưu còn đúng, phải kiểm tra lại với người hoặc nguồn khác | P01, P02 | Khoảng 15 phút chờ bạn trả lời (P01); mở email đối chiếu (P02) | 03:17, 03:00 |
-| 4 | Khi có thay đổi phải tự nhớ và sửa từng mục liên quan, dễ sót | P02 | 10–15 phút cập nhật; báo thức cũ làm dậy sớm khoảng 1 tiếng | 03:23, 03:48, 04:37 |
+| 4 | Khi có thay đổi phải tự nhớ các mục liên quan cần sửa; một số báo thức cũ bị bỏ sót | P02 | 10–15 phút cập nhật; báo thức cũ làm dậy sớm khoảng 1 tiếng | 03:23, 03:48, 04:37 |
 
-Mức độ: tốn thời gian nhưng không ai trễ hạn. P01 vẫn nộp đúng hạn (04:01). P02 cho rằng hậu quả *"không có gì nghiêm trọng lắm"* (03:48).
+Giới hạn: P01 vẫn nộp đúng hạn (04:01); transcript không xác nhận tình trạng trễ hạn của mọi việc ở P02. P02 cho rằng hậu quả báo thức cũ *"không có gì nghiêm trọng lắm"* (03:48).
 
 ## 3. Đối chiếu giả thuyết ngày 17
 
@@ -53,7 +56,7 @@ Mức độ: tốn thời gian nhưng không ai trễ hạn. P01 vẫn nộp đ�
 |---|---|
 | H1a: Ghi việc ở nhiều nơi | Có dấu hiệu ủng hộ ở P01 (04:18). P02 dùng Notes cho trường hợp được kể, đồng thời đối chiếu với email. |
 | H1b: Khó tìm lại hoặc khó theo dõi | Ủng hộ ở P01, khó ở khâu tìm lại. P02 tìm nhanh, cái khó nằm ở khâu theo dõi thay đổi. |
-| H1c: Chi phí hoặc hệ quả đáng kể | Có chi phí khoảng 5–25 phút mỗi lần nhưng hệ quả nhỏ. Chưa rõ mức độ đáng kể. |
+| H1c: Chi phí hoặc hệ quả đáng kể | P01 tìm ảnh 5–7 phút rồi chờ trả lời khoảng 15 phút; P02 tìm dưới 10 giây rồi mất 10–15 phút kiểm tra và cập nhật. P01 nộp đúng hạn; P02 nói hậu quả không nghiêm trọng. Không gộp các thời gian thành chi phí chung; mức độ đáng kể chưa rõ. |
 | H1d: Có cách tự xử lý | Ủng hộ. P01 hỏi bạn cùng nhóm, P02 đối chiếu email và sửa tay. |
 | H2: Cách làm hiện tại đã đủ tốt | Bằng chứng trái chiều. Khâu tìm lại của P02 ổn, nhưng khâu giữ thông tin cập nhật thì chưa. |
 | H3: Vấn đề nằm ở ưu tiên hoặc bắt đầu làm | Chưa có evidence. |
@@ -71,7 +74,7 @@ Mức độ: tốn thời gian nhưng không ai trễ hạn. P01 vẫn nộp đ�
 
 ### Yêu cầu
 
-**Không người dùng nào nêu yêu cầu tính năng.** Các yêu cầu dưới đây là [Suy luận] từ pain point:
+**Không người dùng nào nêu yêu cầu tính năng.** Các gợi ý dưới đây là [Suy luận] từ pain point, chưa phải yêu cầu đã được xác nhận hoặc ràng buộc đã chốt:
 
 - Không thêm bước nào lúc ghi.
 - Tìm được việc nằm trong ảnh hoặc ghi chú mà không cần nhớ đã lưu ở đâu.
@@ -92,23 +95,23 @@ Mức độ: tốn thời gian nhưng không ai trễ hạn. P01 vẫn nộp đ�
 
 ## 5. Điểm tựa cho prototype và ẩn số
 
-- **Insight làm điểm tựa:** Insight 1, vì nó khớp trực tiếp với Case 5: việc nằm rải rác trong ảnh và ghi chú, AI gom lại.
-- **Ràng buộc thiết kế:** Insight 3. Prototype không được thêm thao tác lúc ghi.
-- **Ẩn số chính (từ Insight 2):** Người dùng có **tin** danh sách và hạn chót do AI rút ra không, hay vẫn mở lại ảnh gốc, hỏi bạn hoặc kiểm tra email như trước?
-- **Ẩn số phụ:**
-  - Khi một việc thay đổi, người dùng sửa trong danh sách thế nào?
-  - Danh sách tổng hợp có thật sự giảm thời gian so với 5–7 phút lục ảnh không?
-- **Buổi thử prototype không trả lời được:** tình huống này lặp lại thường xuyên đến đâu. Câu này cần phỏng vấn thêm người.
+- **Insight đề xuất làm điểm tựa:** Tìm lại ghi chú nhanh không đồng nghĩa việc kiểm tra và cập nhật thông tin liên quan khi có thay đổi là thuận tiện. Đây là diễn giải từ P02; P01 cũng kiểm tra thông tin nhưng vì lý do khác.
+- **Hypothesis Problem ngày 19 — PROPOSED — PENDING TEAM REVIEW:** Khi thông tin của một việc đã ghi thay đổi, người đang theo dõi nhiều việc học hoặc công việc có thể gặp khó khi kiểm tra và cập nhật các thông tin liên quan bởi vì họ phải tự nhớ và đối chiếu những mục cần sửa, dẫn đến tốn thời gian cập nhật và có thể để lại thông tin hoặc nhắc việc cũ.
+- **Ẩn số chính:** Khi được đặt trong tình huống thông tin thay đổi, tester có nhận biết, kiểm tra và quyết định cập nhật các mục liên quan với sự hỗ trợ của prototype như thế nào; họ có phát hiện và xử lý thông tin cũ không?
+- **Cân nhắc thiết kế chưa chốt:** Tính nhanh và đơn giản từ Insight 3 đáng kiểm tra; chưa đủ bằng chứng để áp đặt prototype không được thêm bất kỳ thao tác nào.
+- **Still Unproven:** Tần suất, mức ảnh hưởng, nguyên nhân ở các bối cảnh khác và hiệu quả giải pháp; hai phiên thử không chứng minh hiệu quả phổ quát. Các câu hỏi về độ tin cậy AI và tìm ảnh là câu hỏi phụ có thể xem xét, chưa thay thế ẩn số chính.
 
 ## 6. Giải pháp thay thế đã có: Notion / Notion AI
 
 - [Evidence] P02 đã thử Notion và bỏ vì *"mất công thiết lập"* (05:01). Đây là evidence về một giải pháp thay thế đã thất bại.
-- [Suy luận] Notion AI có thể rút việc cần làm và tìm kiếm trong nội dung, nhưng chỉ với nội dung **đã nằm trong Notion**. Người dùng phải chuyển chỗ ghi, đúng vào điều họ không đánh đổi (Insight 3).
+- [Suy luận, chưa kiểm chứng] Khả năng và phạm vi truy cập của Notion AI cần được xác minh; chưa đủ evidence để kết luận người dùng không chấp nhận chuyển chỗ ghi.
 - [Giả thuyết nhóm, chưa có trong transcript] Notion thiếu hướng dẫn cụ thể, công cụ chưa phân loại rõ, phải làm nhiều bước và khó điều chỉnh theo cá nhân. Gần với evidence nhất là ý "nhiều bước", vì khớp với "mất công thiết lập".
-- [Suy luận] Vấn đề có thể không nằm ở việc thiếu tùy chỉnh mà ở việc **người dùng phải tự tùy chỉnh từ đầu**. Hướng phù hợp là mặc định tốt, để AI tự thích nghi và người dùng chỉ sửa khi AI làm sai.
+- [Suy luận] Việc tự thiết lập từ đầu có thể là một yếu tố; giả thuyết về mặc định và quyền sửa của người dùng cần được đánh giá thêm, chưa phải hướng đã chọn.
 - Câu hỏi cần thêm: *"Lần bạn thử Notion, bạn đã làm những bước gì? Bạn dừng lại ở bước nào?"*
 
 ## 7. Định hướng giải pháp của nhóm
+
+Các ý tưởng trong mục 7–9 được giữ làm tư liệu thảo luận. Đây không phải quyết định của nhóm, không xác lập yêu cầu, Solution Parking Lot hoặc Option A/B/C; chúng cần được xem xét lại theo insight và ẩn số ở mục 5 sau khi nhóm duyệt Gate 1.
 
 ### 7.1 Mô tả ý tưởng
 
@@ -140,7 +143,7 @@ Mức độ: tốn thời gian nhưng không ai trễ hạn. P01 vẫn nộp đ�
 |---|---|---|
 | Chia nội dung theo từng app | P01 không nhớ đã lưu ở app nào (04:47) | Mặc định xếp theo **việc và hạn chót**. App nguồn chỉ là nhãn hoặc bộ lọc. |
 | Bước kết nối app chính là "thiết lập" | P02 bỏ Notion vì mất công thiết lập (05:01) | Bắt đầu với **1 app dùng nhiều nhất**, thêm dần sau |
-| Vẫn phải mở thêm một trang web | Người dùng không muốn mở thêm chỗ mới | Đẩy báo cáo buổi tối **ra thông báo hoặc tin nhắn**. Web chỉ dùng khi cần xem chi tiết. |
+| Vẫn phải mở thêm một trang web | P01 coi việc không mở thêm ứng dụng là thuận tiện; chưa rõ mức chấp nhận trang mới | Đẩy báo cáo buổi tối **ra thông báo hoặc tin nhắn**. Web chỉ dùng khi cần xem chi tiết. |
 | Nhắc việc trên web kém tin cậy | Thông báo của web trên điện thoại yếu, nhất là iPhone. P02 dựa vào báo thức của máy. | Nhắc qua kênh người dùng đã quen |
 | Note thủ công trùng với Notes | P02 đã hài lòng với Notes (04:37) | Không biến web thành thêm một app ghi chú. Chỉ cho sửa hoặc ghi thêm vào việc AI đã gom. |
 | Chỉ gom ảnh | Thông tin của P02 nằm ở chữ (Notes, email), không phải ảnh (01:53, 03:00) | Gom **cả ảnh và chữ** |
@@ -222,7 +225,7 @@ Cách thay thế có thể dùng:
 
 ## 9. Gợi ý ba option A/B/C
 
-[Suy luận] Cả ba option dùng chung bối cảnh, dữ liệu và giao diện cơ bản (70%), chỉ khác ở **mức tự chủ của AI**, phù hợp với mục Human–AI Autonomy Spectrum trong [Three-option Design Sheet](three-option-design-sheet.md). Cách chia này kiểm tra trực tiếp ẩn số về độ tin cậy.
+[Suy luận, chưa chốt] Các gợi ý dưới đây đề xuất dùng chung bối cảnh, dữ liệu và giao diện cơ bản (70%) và thay đổi mức tự chủ của AI. Chưa xác định chúng tạo thành ba option có ý nghĩa hoặc phù hợp với ẩn số chính về cập nhật thông tin; các option trong [Three-option Design Sheet](three-option-design-sheet.md) vẫn là TBD.
 
 | | Option A: AI tự làm | Option B: AI đề xuất, người duyệt | Option C: Người dùng tự hỏi |
 |---|---|---|---|
@@ -237,7 +240,7 @@ Cách thay thế có thể dùng:
 
 ## 10. Cần quan sát ở buổi thử ngày 19
 
-Giao cho người dùng một nhiệm vụ giống chuyện họ đã kể, ví dụ *"Tìm lại yêu cầu báo cáo bạn đã chụp tuần trước."* Quan sát hành vi, không hỏi "bạn thích bản nào".
+Nhiệm vụ dự kiến cần tập trung vào tình huống thông tin của một việc thay đổi và việc kiểm tra, cập nhật các mục liên quan. Các câu hỏi dưới đây là gợi ý khám phá bổ sung, chưa phải test script đã chốt.
 
 - Người dùng có mở ảnh hoặc tin nhắn gốc để kiểm tra danh sách AI tạo ra không?
 - Họ có sửa phần chữ hoặc hạn chót AI đọc được không?
