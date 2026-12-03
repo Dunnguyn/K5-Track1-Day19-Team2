@@ -4,13 +4,14 @@
 | Option | Tên phương án | Prototype URL | Source Code | Status |
 | --- | --- | --- | --- | --- |
 | A | AI tự cập nhật | [mvp/a.html](mvp/a.html) | [mvp/](mvp/) | READY |
+| B | AI đề xuất, bạn duyệt | [mvp/b.html](mvp/b.html) | [mvp/](mvp/) | READY |
 | C | Hỏi trợ lý | [mvp/c.html](mvp/c.html) | [mvp/](mvp/) | READY |
 
 **Bản cuối cùng: Option A — đã tái cấu trúc** theo [Next Change](group-feedback-synthesis.md#4-one-group-next-change). A/B/C ở trên là ba phương án dùng để so sánh.
 
 ## Hướng dẫn truy cập
 
-1. Mở `mvp/index.html` (hoặc trực tiếp `mvp/a.html`, `mvp/c.html`) bằng trình duyệt hiện đại.
+1. Mở `mvp/index.html` (hoặc trực tiếp `mvp/a.html`, `mvp/b.html`, `mvp/c.html`) bằng trình duyệt hiện đại.
 2. Không cần cài đặt, không cần backend, không cần đăng nhập.
 3. Khi cho người thử dùng, thêm `?test` vào địa chỉ (ví dụ `a.html?test`) để ẩn trang Insight & bối cảnh và các dòng gợi ý, tránh lộ đáp án.
 4. Ba bản dùng chung dữ liệu mẫu D1–D6 và cùng một nhiệm vụ; chỉ khác mức tự chủ của AI.

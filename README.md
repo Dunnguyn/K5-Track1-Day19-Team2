@@ -22,11 +22,12 @@ Chi tiết và nguồn: [Three-option Design Sheet](three-option-design-sheet.md
 | Option | Mô tả | Prototype |
 | --- | --- | --- |
 | A | AI tự cập nhật — AI tự sửa lúc 21:00, ghi nhật ký, có Undo | [Option A](mvp/a.html) |
+| B | AI đề xuất, bạn duyệt — chưa đổi gì tới khi người dùng Chấp nhận | [Option B](mvp/b.html) |
 | C | Hỏi trợ lý — chỉ trả lời khi được hỏi, kèm nguồn gốc | [Option C](mvp/c.html) |
 
 **Prototype cuối cùng của nhóm: Option A — bản A đã tái cấu trúc theo Next Change.** A/B/C là ba phương án dùng để so sánh; bản nộp cuối là **A** sau khi áp dụng thay đổi ở mục 5.
 
-Option B (AI đề xuất, người duyệt) đã được loại khỏi bản nộp cuối; phần so sánh B vẫn giữ trong tài liệu feedback/design để làm bằng chứng.
+Option B (AI đề xuất, người duyệt) vẫn được giữ trong repo để so sánh nhưng **không nằm trong bản nộp cuối**; bản nộp cuối là **A**.
 
 Liên kết và trạng thái: [Prototype Link](prototype-link.md). Bản MVP dùng chung dữ liệu D1–D6 và nhiệm vụ, chỉ khác mức tự chủ của AI.
 
@@ -64,7 +65,7 @@ Xem [AI Support Log](ai-support-log.md).
 | Nhóm | [TEAM](TEAM.md) |
 | Thiết kế | [Three-option Design Sheet](three-option-design-sheet.md) |
 | Prototype | [Prototype Link](prototype-link.md) · [Skeleton](prototype/README.md) |
-| MVP trải nghiệm | [mvp/](mvp/index.html) · bản A (bản cuối) và C, tập trung insight cập nhật khi thông tin thay đổi |
+| MVP trải nghiệm | [mvp/](mvp/index.html) · 3 bản A/B/C (bản nộp cuối là A), tập trung insight cập nhật khi thông tin thay đổi |
 | Kiểm thử | [Kế hoạch](testing/testing-plan.md) · [Kịch bản](testing/test-script.md) · [Quan sát](testing/observation-checklist.md) |
 | Bằng chứng ngày 17 | [Danh mục](evidence/README.md) |
 | Tổng hợp | [Group Feedback Synthesis](group-feedback-synthesis.md) |
