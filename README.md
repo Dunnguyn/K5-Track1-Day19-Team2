@@ -25,6 +25,8 @@ Chi tiết và nguồn: [Three-option Design Sheet](three-option-design-sheet.md
 | B | AI đề xuất, bạn duyệt — chưa đổi gì tới khi người dùng Chấp nhận | [Option B](mvp/b.html) |
 | C | Hỏi trợ lý — chỉ trả lời khi được hỏi, kèm nguồn gốc | [Option C](mvp/c.html) |
 
+**Prototype cuối cùng của nhóm: Option A — bản A đã tái cấu trúc theo Next Change.** A/B/C là ba phương án dùng để so sánh; bản nộp cuối là **A** sau khi áp dụng thay đổi ở mục 5.
+
 Liên kết và trạng thái: [Prototype Link](prototype-link.md). Bản MVP dùng chung dữ liệu D1–D6 và nhiệm vụ, chỉ khác mức tự chủ của AI.
 
 ## 4. Đóng góp của từng thành viên
@@ -45,7 +47,7 @@ Liên kết và trạng thái: [Prototype Link](prototype-link.md). Bản MVP d�
 
 - **Pattern:** Cả hai tester chọn **Option A** (mượt, ít thao tác, có Undo); cả ba bản đều thiếu một khung tổng hợp rõ ràng theo thời gian.
 - **Counter-evidence:** A được chọn nhưng vẫn lỗi OCR (ảnh nhiều ngày tháng) và thiếu ngày trong báo cáo — "được chọn" không đồng nghĩa "đã hoàn chỉnh".
-- **Next Change:** Tái cấu trúc quanh **một khung lịch–plan tổng hợp** — hiển thị rõ ngày + giờ, đưa "Mấy ngày tới" lên trang đầu, duyệt ngay trong khung lịch/plan, lược nút "vì sao".
+- **Next Change:** Tái cấu trúc quanh **một khung lịch–plan tổng hợp** — hiển thị rõ ngày + giờ, đưa "Mấy ngày tới" lên trang đầu, cho thao tác/hoàn tác ngay trong khung lịch–plan của **A**, lược nút "vì sao".
 - **Still Unproven:** Tái cấu trúc có thực sự hết rối không; lược nút "vì sao" có làm mất niềm tin không; hành vi ngoài hai tester.
 
 Chi tiết: [tổng hợp nhóm](group-feedback-synthesis.md), [Feedback Dung/VuDinhDang](prototype-feedback-2A202603552.md), [Feedback Bách/VuNhatMinh](prototype-feedback-2A202603596.md).

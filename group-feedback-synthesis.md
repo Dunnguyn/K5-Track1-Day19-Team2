@@ -35,7 +35,9 @@ Nguồn: [Feedback 1 — VuDinhDang](prototype-feedback-2A202603552.md) · [Feed
 
 ## 4. One Group Next Change
 
-- **Quyết định thay đổi duy nhất:** Tái cấu trúc thông tin quanh **một khung lịch–plan tổng hợp duy nhất** — hiển thị rõ **ngày + giờ** cho từng việc, đưa **"Mấy ngày tới" lên trang đầu**, cho **duyệt/thao tác ngay trong khung lịch–plan** (hướng B), và **lược nút "vì sao"**.
+**Prototype cuối cùng: Option A — đã tái cấu trúc theo Next Change dưới đây.**
+
+- **Quyết định thay đổi duy nhất:** Tái cấu trúc thông tin quanh **một khung lịch–plan tổng hợp duy nhất** — hiển thị rõ **ngày + giờ** cho từng việc, đưa **"Mấy ngày tới" lên trang đầu**, cho **thao tác/hoàn tác ngay trong khung lịch–plan của A**, và **lược nút "vì sao"**.
 - **Bằng chứng hỗ trợ:** VuNhatMinh nói báo cáo A *"không ghi rõ ngày của việc, chỉ ghi giờ"*; B *"không tưởng tượng được nó thực sự ở đâu, phải mở lịch ra check lại, xong còn phải check trùng"*; C *"đưa nhiều thông tin quá khiến tin nhắn và lịch bị rối"*. VuDinhDang nói B *"nguồn rời rạc"*, C *"phải hiểu toàn bộ nguồn"*.
 - **Lý do lựa chọn:** Đây là quy luật lặp lại ở cả hai tester và cả ba phương án; A đã được chọn ở cả hai nên tái cấu trúc thông tin là cách củng cố hướng đi thay vì thêm tính năng.
 

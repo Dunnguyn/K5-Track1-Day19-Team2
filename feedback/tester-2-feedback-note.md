@@ -42,5 +42,5 @@
 
 - **OBSERVED:** Tester nêu A thiếu ngày trong báo cáo (chỉ có giờ), nút "vì sao" không hữu ích, nên đưa "mấy ngày tới" lên trang đầu; B báo cáo rối, không thấy việc ở đâu, phải mở lịch check trùng, nên tích hợp vào lịch/plan; C trợ lý chiếm màn hình, tin nhắn trôi, quá tải thông tin làm rối tin nhắn và lịch.
 - **INTERPRETED:** Vấn đề không nằm ở mức tự chủ của AI mà ở **cách tổ chức và trình bày thông tin theo thời gian**. Cả A, B, C đều buộc người dùng tự dựng lại bức tranh "việc này ở đâu, khi nào" — A thiếu ngày, B thiếu khung lịch, C quá nhiều thông tin trong khung chat.
-- **DECIDED — NEXT CHANGE (đề xuất cá nhân):** Tái cấu trúc quanh **một khung lịch–plan tổng hợp duy nhất**: hiển thị rõ ngày + giờ cho từng việc, đưa "Mấy ngày tới" lên trang đầu, và cho B duyệt ngay trong khung lịch/plan thay vì phải mở lịch riêng.
+- **DECIDED — NEXT CHANGE (đề xuất cá nhân):** Tái cấu trúc quanh **một khung lịch–plan tổng hợp duy nhất**: hiển thị rõ ngày + giờ cho từng việc, đưa "Mấy ngày tới" lên trang đầu, và cho thao tác/hoàn tác ngay trong khung lịch–plan của A thay vì phải mở lịch riêng.
 - **STILL UNPROVEN:** Chưa biết sau khi thêm ngày và dời plan lên đầu thì A có hết vấn đề không; chưa test B/C sau khi tái cấu trúc; chưa có dữ liệu thời gian hoàn thành và First Action.

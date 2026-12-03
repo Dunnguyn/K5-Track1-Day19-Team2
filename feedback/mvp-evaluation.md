@@ -133,7 +133,8 @@ Thang điểm định tính: **Mạnh / Khá / Yếu / Chưa có dữ liệu**. 
 
 ### 3.3. DECIDED — NEXT CHANGE (quyết định cho vòng sau)
 
-- **Chốt một Next Change duy nhất:** **tái cấu trúc thông tin quanh một khung lịch–plan tổng hợp duy nhất** — hiển thị rõ **ngày + giờ** cho từng việc, đưa **"Mấy ngày tới" lên trang đầu**, và cho **B duyệt ngay trong khung lịch/plan** thay vì mở lịch riêng. (Chi tiết ở mục 5.)
+- **Prototype cuối cùng: Option A — đã tái cấu trúc theo Next Change dưới đây.**
+- **Chốt một Next Change duy nhất:** **tái cấu trúc thông tin quanh một khung lịch–plan tổng hợp duy nhất cho bản A** — hiển thị rõ **ngày + giờ** cho từng việc, đưa **"Mấy ngày tới" lên trang đầu**, và cho **thao tác/hoàn tác ngay trong khung lịch–plan của A** thay vì mở lịch riêng. (Chi tiết ở mục 5.)
 - **Việc phụ (không phải Next Change):** lược nút "vì sao", chỉ giữ check đúng/sai; cải thiện OCR ảnh nhiều ngày tháng; lưu lịch sử khi Bỏ qua/Sửa.
 
 ### 3.4. STILL UNPROVEN (điều chưa thể chứng minh)
@@ -161,10 +162,10 @@ Thang điểm định tính: **Mạnh / Khá / Yếu / Chưa có dữ liệu**. 
 
 ## 5. Một Next Change duy nhất của nhóm
 
-**Quyết định:** **Tái cấu trúc thông tin quanh một khung lịch–plan tổng hợp duy nhất** cho bản A:
+**Quyết định:** **Prototype cuối cùng là Option A, được tái cấu trúc thông tin quanh một khung lịch–plan tổng hợp duy nhất:**
 1. Mỗi việc hiển thị rõ **ngày + giờ** (không chỉ giờ).
 2. Đưa **"Mấy ngày tới" lên trang đầu** — màn hình dễ xem nhất.
-3. Cho **duyệt/thao tác ngay trong khung lịch–plan** (áp dụng cho hướng B), thay vì phải mở lịch riêng và check trùng.
+3. Cho **thao tác/hoàn tác ngay trong khung lịch–plan của A**, thay vì phải mở lịch riêng và check trùng.
 4. Lược nút **"vì sao"**, chỉ giữ check đúng/sai.
 
 - **Bằng chứng dẫn dắt:**

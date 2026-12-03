@@ -1,24 +1,15 @@
 # Bảng tổng hợp phản hồi toàn đội
 
-**Thời lượng:** 20 phút, sau khi ba thành viên hoàn thành ba Feedback Note cá nhân.
+> Bản đầy đủ: [Group Feedback Synthesis](../group-feedback-synthesis.md). File này giữ bản tóm tắt dùng trong MVP.
 
-**Cách thực hiện:** Cùng đối chiếu từng Feedback Note, ghi hành vi và lời nói có căn cứ của từng tester. Chỉ ghi quy luật khi có bằng chứng lặp lại; ghi rõ điểm đối lập và những ô chưa có dữ liệu. Không suy diễn phản hồi hoặc điền kết quả trước khi thử nghiệm.
+**Quy mô:** 2 thành viên, 2 tester (VuDinhDang và VuNhatMinh), mỗi người trải đủ A/B/C.
 
-| Nội dung đối chiếu | Feedback 1 — Tester của TV 1 | Feedback 2 — Tester của TV 2 | Feedback 3 — Tester của TV 3 | Quy luật lặp lại hoặc điểm đối lập |
-| --- | --- | --- | --- | --- |
-| **First Action:** Điểm chạm đầu tiên | Chưa ghi nhận | Chưa ghi nhận | Chưa ghi nhận | Chưa tổng hợp |
-| **Major Breakdown:** Điểm tắc nghẽn lớn nhất | Chưa ghi nhận | Chưa ghi nhận | Chưa ghi nhận | Chưa tổng hợp |
-| **Control Taken:** Cách người dùng lấy lại quyền kiểm soát | Chưa ghi nhận | Chưa ghi nhận | Chưa ghi nhận | Chưa tổng hợp |
-| **Selected Option:** Phương án được chọn | Chưa ghi nhận | Chưa ghi nhận | Chưa ghi nhận | Chưa tổng hợp |
-| **Key Trade-off:** Sự đánh đổi then chốt | Chưa ghi nhận | Chưa ghi nhận | Chưa ghi nhận | Chưa tổng hợp |
+| Nội dung đối chiếu | Kết quả |
+| --- | --- |
+| Selected Option | Option A (cả hai tester) |
+| Pattern | Cả ba bản đều thiếu một khung tổng hợp rõ ràng theo thời gian |
+| Prototype cuối cùng | **Option A — đã tái cấu trúc** |
+| Next Change | Hiển thị ngày + giờ cho từng việc, đưa "Mấy ngày tới" lên trang đầu, thao tác/hoàn tác ngay trong khung lịch–plan của A, lược nút "vì sao" |
+| Still Unproven | Tái cấu trúc có thực sự hết rối không; lược nút "vì sao" có làm mất niềm tin không; hành vi ngoài hai tester |
 
-## Quyết định hành động tiếp theo của cả nhóm
-
-- **Đúng một Next Change nhóm thống nhất cho vòng tiếp theo:** Chưa quyết định.
-- **Dữ kiện thực tế cụ thể từ ba cuộc thử nghiệm dẫn đến quyết định:** Chưa tổng hợp. Ghi rõ tester, hành vi hoặc lời nói và liên kết đến Feedback Note tương ứng; nêu cả dữ kiện trái chiều nếu có.
-- **Still Unproven — Điều quan trọng vẫn chưa thể chứng minh sau ba phiên test:** Chưa tổng hợp. Ghi rõ những giả định còn thiếu bằng chứng, giới hạn của ba phiên thử và thông tin cần thu thập thêm; không xem kết quả của ba người là bằng chứng đại diện cho toàn bộ thị trường.
-
-## Nguồn Feedback Note
-
-- [Feedback Note của Người phỏng vấn số 1](test\feedback_p01.md) 
-- [Feedback Note của Người phỏng vấn số 2](test\feedback_p02.md) 
+Nguồn: [Feedback 1 — VuDinhDang](../prototype-feedback-2A202603552.md) · [Feedback 2 — VuNhatMinh](../prototype-feedback-2A202603596.md).

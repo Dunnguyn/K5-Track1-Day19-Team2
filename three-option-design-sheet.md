@@ -57,6 +57,8 @@ Không tìm thấy Solution Parking Lot riêng trong repository ngày 17. Các �
 
 Ba option dùng chung bối cảnh, dữ liệu và giao diện cơ bản (mục 4), chỉ khác ở **mức tự chủ của AI khi phát hiện thay đổi** (mục 5).
 
+**Prototype cuối cùng: Option A — đã tái cấu trúc theo Next Change (xem [Group Feedback Synthesis](group-feedback-synthesis.md)).**
+
 ### Option A
 
 - Tên phương án: **AI tự cập nhật**

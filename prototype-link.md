@@ -7,6 +7,8 @@
 | B | AI đề xuất, bạn duyệt | [mvp/b.html](mvp/b.html) | [mvp/](mvp/) | READY |
 | C | Hỏi trợ lý | [mvp/c.html](mvp/c.html) | [mvp/](mvp/) | READY |
 
+**Bản cuối cùng: Option A — đã tái cấu trúc** theo [Next Change](group-feedback-synthesis.md#4-one-group-next-change). A/B/C ở trên là ba phương án dùng để so sánh.
+
 ## Hướng dẫn truy cập
 
 1. Mở `mvp/index.html` (hoặc trực tiếp `mvp/a.html`, `mvp/b.html`, `mvp/c.html`) bằng trình duyệt hiện đại.
