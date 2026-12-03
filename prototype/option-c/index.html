@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bản C — Prototype Case 5</title>
+<link rel="stylesheet" href="../shared/styles.css">
+</head>
+<body>
+<noscript>Prototype cần bật JavaScript.</noscript>
+<script src="../shared/data.js"></script>
+<script src="../shared/common.js"></script>
+<script>
+/* Option C — Người dùng tự hỏi (autonomy thấp).
+   Không có báo cáo tối, không gắn cờ thay đổi. Chatbot chỉ trả lời khi được hỏi, luôn kèm nguồn và nói rõ khi nguồn lệch nhau.
+   AI không tự sửa gì; người dùng tự sửa việc và nhắc trong "Mấy ngày tới". Câu trả lời là canned, khớp theo từ khóa. */
+(function () {
+  const P = window.PROTO;
+  const norm = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'd').toLowerCase();
+  const cards = (ids) => '<div class="chips">' + ids.map((id) => P.srcChip(id)).join('') + '</div>';
+  const now = (id) => P.state.tasks[id];
+  const listLine = (txt) => '<div class="muted small" style="margin-top:6px">Trong danh sách việc của bạn hiện tại: ' + txt + '</div>';
+  const alarms = () => Object.values(P.state.reminders).filter((r) => r.active).sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time));
+
+  const INTENTS = [
+    { key: 'report', re: /bao cao|lam sang|benh an|bien luan/, answer: () =>
+      'Ảnh chụp bảng (Zalo, 07/12) ghi hạn <b>Thứ Sáu 11/12</b>.<br>Tin nhắn nhóm mới hơn (08/12, 17:40) nói: “bổ sung phần biện luận cận lâm sàng, hạn lùi sang <b>Thứ Hai 14/12</b>”.' +
+      '<div class="warnline">⚠️ Hai nguồn lệch nhau — tin nhắn là nguồn mới hơn.</div>' + cards(['D1', 'D2']) + listLine('hạn ' + P.fmtDate(now('T1').date)) },
+    { key: 'flight', re: /\bbay\b|chuyen bay|ve may|san bay|ha noi|hanoi/, answer: () =>
+      'Ghi chú “Lịch ra Hà Nội” (06/12) ghi bay <b>07:00</b> Thứ Năm 10/12.<br>Email xác nhận đổi vé (08/12, 20:05) ghi giờ khởi hành mới <b>13:00</b>.' +
+      '<div class="warnline">⚠️ Hai nguồn lệch nhau — email là nguồn mới hơn.</div>' + cards(['D3', 'D4']) + listLine('bay ' + now('T2').time) },
+    { key: 'hotel', re: /phong|khach san|check.?in/, answer: () =>
+      'Ghi chú ghi nhận phòng khách sạn <b>11:00</b> Thứ Năm 10/12. Mình không thấy nguồn nào mới hơn về giờ nhận phòng.' + cards(['D3']) + listLine(now('T3').time) },
+    { key: 'friend', re: /gap|hen|minh o ha noi|ban minh/, answer: () =>
+      'Ghi chú ghi gặp Minh <b>14:00</b> Thứ Năm 10/12. Mình không thấy nguồn nào mới hơn về cuộc hẹn này.' + cards(['D3']) + listLine(now('T4').time) },
+    { key: 'form', re: /phieu|dang ky|phong dao tao/, answer: () =>
+      'Ảnh thông báo (Zalo, 08/12) nói nộp phiếu đăng ký thi tại phòng đào tạo, nhưng <b>không ghi hạn nộp</b>. Mình không đoán hạn được.' + cards(['D5']) +
+      listLine(now('T5').date ? 'hạn ' + P.fmtDate(now('T5').date) : 'chưa rõ hạn') },
+    { key: 'alarm', re: /bao thuc|nhac|thuc day|dong ho/, answer: () => {
+      const a = alarms();
+      return 'Các nhắc việc đang bật:<ul>' + (a.length ? a.map((r) => '<li><b>' + r.time + '</b> ' + P.fmtDate(r.date) + ' — ' + P.esc(r.label) + '</li>').join('') : '<li>Không có</li>') + '</ul>' +
+        'Báo thức trong ghi chú được đặt theo lịch trong ghi chú “Lịch ra Hà Nội”.' + cards(['D3']); } },
+    { key: 'exam', re: /\bthi\b|cccd|the du thi/, answer: () =>
+      'Ghi chú ghi <b>Thi 08:00 Thứ Bảy 12/12</b>, mang CCCD và thẻ dự thi. Báo thức 06:00 hôm đó.' + cards(['D3']) },
+    { key: 'changes', re: /thay doi|doi chua|co gi moi|cap nhat|moi nhat|khac nhau|lech/, answer: () =>
+      'Có 2 nguồn mới hơn ảnh và ghi chú cũ:<ul><li>Tin nhắn nhóm 08/12: hạn báo cáo lùi sang <b>Thứ Hai 14/12</b>, thêm phần biện luận cận lâm sàng.</li>' +
+      '<li>Email 08/12: giờ bay đổi sang <b>13:00</b> Thứ Năm 10/12.</li></ul>' + cards(['D2', 'D4']) },
+    { key: 'thursday', re: /ngay mai|thu nam|thu 5|10\/12/, answer: () =>
+      '<b>Thứ Năm 10/12</b>, theo những gì bạn đã lưu:<ul><li>Bay SGN → HAN — <span class="warnline">ghi chú ghi 07:00, email đổi vé (08/12) ghi 13:00</span></li>' +
+      '<li>Nhận phòng 11:00 (ghi chú)</li><li>Gặp Minh 14:00 (ghi chú)</li></ul>' + cards(['D3', 'D4']) },
+    { key: 'overview', re: /viec|lich|ngay toi|tuan|can lam|sap toi|co gi|todo|deadline|han/, answer: () =>
+      'Các việc trong mấy ngày tới, theo những gì bạn đã lưu:<ul>' +
+      '<li><b>Thứ Năm 10/12:</b> Bay SGN → HAN — <span class="warnline">⚠️ ghi chú ghi 07:00, email đổi vé (08/12) ghi 13:00</span>. Nhận phòng 11:00, gặp Minh 14:00 (từ ghi chú).</li>' +
+      '<li><b>Thứ Sáu 11/12:</b> Nộp báo cáo ca lâm sàng — <span class="warnline">⚠️ tin nhắn nhóm (08/12) nói hạn lùi sang Thứ Hai 14/12 và thêm phần biện luận</span>.</li>' +
+      '<li><b>Thứ Bảy 12/12:</b> Thi 08:00.</li><li><b>Chưa rõ hạn:</b> Nộp phiếu đăng ký thi.</li></ul>' +
+      cards(['D1', 'D2', 'D3', 'D4', 'D5']) + '<div class="muted small" style="margin-top:6px">Mình chỉ trả lời, không tự sửa danh sách việc.</div>' }
+  ];
+  const FALLBACK = 'Mình không tìm thấy nội dung nào khớp trong ảnh, tin nhắn, ghi chú và email bạn đã lưu. Bạn thử hỏi theo việc hoặc ngày, ví dụ “báo cáo”, “thứ Năm”, “việc tuần này”.';
+
+  function ask(q) {
+    q = q.trim(); if (!q) return;
+    const n = norm(q), hit = INTENTS.find((i) => i.re.test(n));
+    P.state.x.chat.push({ me: true, html: P.esc(q) });
+    P.state.x.chat.push({ me: false, html: hit ? hit.answer() : FALLBACK });
+    P.log('ask', '"' + q + '" → ' + (hit ? hit.key : 'không khớp'));
+    P.render();
+    window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+    const inp = document.querySelector('#q'); if (inp) inp.focus();
+  }
+  P.submits['c-ask'] = (form) => ask(form.querySelector('#q').value);
+  P.actions['c-suggest'] = (el) => ask(el.dataset.q);
+
+  P.init({
+    id: 'C',
+    screen3Back: 1,
+    onFresh: (S) => { S.x.chat = [{ me: false, html: 'Chào bạn 👋 Mình tìm trong ảnh, tin nhắn, ghi chú và email bạn đã lưu. Bạn muốn hỏi gì?' }]; },
+    homeBanner: null,
+    homeButtons: () => '<div class="btns pad" style="margin-top:4px"><button class="btn primary" style="flex:1" data-action="goto" data-screen="3">Xem việc mấy ngày tới</button>' +
+      '<button class="btn" style="flex:1" data-action="goto" data-screen="2">💬 Hỏi trợ lý</button></div>',
+    screen3Extra: () => '<button class="fab" data-action="goto" data-screen="2">💬 Hỏi trợ lý</button>',
+    screen2: () => {
+      const msgs = P.state.x.chat.map((m) => '<div class="msg ' + (m.me ? 'me' : 'bot') + '">' + m.html + '</div>').join('');
+      return P.head('Hỏi trợ lý', 'Tìm trong những gì bạn đã lưu', 1, '<button class="linkbtn" data-action="goto" data-screen="3">Danh sách việc ›</button>') +
+        '<div class="chat">' + msgs + '</div>' +
+        '<div class="chat-dock"><div class="suggest">' +
+          '<button class="choice" data-action="c-suggest" data-q="Mấy ngày tới mình có việc gì?">Mấy ngày tới mình có việc gì?</button>' +
+          '<button class="choice" data-action="c-suggest" data-q="Tìm lại ảnh yêu cầu báo cáo">Tìm lại ảnh yêu cầu báo cáo</button>' +
+        '</div><form class="chat-input" data-submit="c-ask"><input id="q" autocomplete="off" placeholder="Hỏi về việc bạn đã lưu…" aria-label="Câu hỏi"><button class="btn primary" type="submit">Gửi</button></form></div>';
+    }
+  });
+})();
+</script>
+</body>
+</html>

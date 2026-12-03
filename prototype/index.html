@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prototype Case 5 — Gom việc khi thông tin thay đổi</title>
+<link rel="stylesheet" href="shared/styles.css">
+<style>
+  .top { border-bottom: 1px solid var(--line); background: #fff; }
+  .top-in { max-width: 1080px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; gap: 12px; }
+  .logo { width: 40px; height: 40px; border-radius: 11px; background: var(--ink); color: #fff; display: inline-flex; align-items: center; justify-content: center; flex: none; }
+  .logo svg { width: 21px; height: 21px; }
+  .brand b { display: block; font-size: 15px; line-height: 1.25; }
+  .brand small { font-size: 12px; color: var(--muted); }
+  .top .pill { margin-left: auto; border: 2px solid var(--line-strong); background: var(--beige); border-radius: 999px; padding: 4px 12px; font-size: 12px; font-weight: 600; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 30px 24px 64px; }
+  h1 { font-size: 30px; font-weight: 700; letter-spacing: -.02em; margin: 0 0 8px; line-height: 1.25; }
+  .lead { color: var(--muted); margin: 0 0 24px; line-height: 1.55; max-width: 780px; font-size: 14px; }
+  .lead a { color: var(--ink); text-underline-offset: 3px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+  .opt {
+    background: #fff; border: 2px solid var(--line-strong); border-radius: 14px; padding: 18px;
+    text-decoration: none; color: inherit; display: block; box-shadow: var(--shadow);
+    transition: background .15s, transform .15s;
+  }
+  .opt:hover { background: var(--beige); transform: translateY(-2px); }
+  .opt .tag { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 9px; background: var(--ink); color: #fff; font-size: 13px; font-weight: 700; margin-bottom: 12px; }
+  .opt b { font-size: 19px; display: block; margin-bottom: 4px; }
+  .opt .muted { font-size: 13px; line-height: 1.45; display: block; }
+  .opt .arrow { display: block; margin-top: 14px; font-size: 13px; font-weight: 600; color: var(--ink); }
+  .box { background: #fff; border: 2px solid var(--line-strong); border-radius: 14px; padding: 18px 20px; margin-top: 18px; line-height: 1.55; font-size: 14px; box-shadow: var(--shadow); }
+  .box h2 { font-size: 15px; font-weight: 700; margin: 0 0 10px; }
+  table { border-collapse: collapse; width: 100%; font-size: 13.5px; }
+  td, th { border-top: 1px solid var(--line); padding: 9px 10px; text-align: left; vertical-align: top; }
+  th { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-weight: 700; }
+  tbody tr:first-child td { border-top: 0; }
+  td:first-child { font-weight: 700; width: 56px; }
+  .task { background: var(--beige); border: 1px solid rgba(23,23,23,.14); border-left: 4px solid var(--beige-strong); border-radius: 10px; padding: 11px 13px; font-weight: 600; margin-top: 10px; }
+  @media (max-width: 640px) {
+    .wrap { padding: 22px 16px 48px; }
+    .top-in { padding: 12px 16px; }
+    h1 { font-size: 24px; }
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <span class="logo" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11"/><path d="M9 12h11"/><path d="M9 18h11"/><path d="m3 6 1.5 1.5L7 5"/><path d="m3 12 1.5 1.5L7 11"/><path d="m3 18 1.5 1.5L7 17"/></svg>
+    </span>
+    <span class="brand"><b>Gom Việc</b><small>Case 5 · Prototype A/B/C</small></span>
+    <span class="pill">Buổi test ngày 19</span>
+  </div>
+</header>
+
+<div class="wrap">
+  <h1>Prototype Case 5 — Gom việc khi thông tin thay đổi</h1>
+  <p class="lead">Ba micro-prototype cho buổi test ngày 19. Cùng bối cảnh, cùng dữ liệu D1–D6, cùng nhiệm vụ; chỉ khác ở việc AI làm gì khi phát hiện thông tin đã thay đổi.
+    Thiết kế: <a href="../three-option-design-sheet.md">Three-option Design Sheet</a> · Insight &amp; Problem: <a href="../day19-insight-problem-final.md">bản chốt</a>.</p>
+
+  <div class="grid">
+    <a class="opt" href="option-a/index.html">
+      <span class="tag">A</span>
+      <b>Bản A</b>
+      <span class="muted">AI tự cập nhật lúc 21:00, bạn xem nhật ký và hoàn tác từng mục.</span>
+      <span class="arrow">Mở prototype A →</span>
+    </a>
+    <a class="opt" href="option-b/index.html">
+      <span class="tag">B</span>
+      <b>Bản B</b>
+      <span class="muted">AI đề xuất từng thay đổi với hai nguồn cạnh nhau; chỉ áp dụng khi bạn chấp nhận.</span>
+      <span class="arrow">Mở prototype B →</span>
+    </a>
+    <a class="opt" href="option-c/index.html">
+      <span class="tag">C</span>
+      <b>Bản C</b>
+      <span class="muted">Không báo cáo tối; bạn hỏi trợ lý, câu trả lời luôn kèm nguồn.</span>
+      <span class="arrow">Mở prototype C →</span>
+    </a>
+  </div>
+
+  <div class="box">
+    <h2>Nhiệm vụ đọc cho tester (giống nhau cho cả ba bản)</h2>
+    <p>Bối cảnh: bạn là sinh viên vừa đi thực tập vừa chuẩn bị ra Hà Nội thi. Đây là tối thứ Tư 09/12, 21:00. Mấy ngày qua bạn đã lưu nhanh việc vào Zalo, Notes và nhận email.</p>
+    <div class="task">“Hãy chuẩn bị cho mấy ngày tới: biết chắc mình phải làm gì, hạn và giờ nào là đúng, và nhắc việc của mình đã đúng chưa.”</div>
+  </div>
+
+  <div class="box">
+    <h2>Dành cho người điều phối — không đưa phần này cho tester</h2>
+    <table>
+      <thead><tr><th>Bản</th><th>Cơ chế (không giải thích cho tester)</th></tr></thead>
+      <tbody>
+        <tr><td>A</td><td>AI tự cập nhật lúc 21:00, hiện nhật ký cũ → mới, cho hoàn tác từng mục.</td></tr>
+        <tr><td>B</td><td>AI đề xuất từng thay đổi với hai nguồn cạnh nhau; chỉ áp dụng khi người dùng chấp nhận.</td></tr>
+        <tr><td>C</td><td>Không có báo cáo tối; chatbot chỉ trả lời khi được hỏi, luôn kèm nguồn; người dùng tự sửa.</td></tr>
+      </tbody>
+    </table>
+    <p><b>Thứ tự:</b> phiên 01 A → B → C · phiên 02 C → B → A. <b>Trước mỗi bản:</b> bấm <b>Reset</b> trên thanh trên cùng.
+      Nút <b>Facilitator</b> mở bảng đếm thời gian, kiểm tra 5 tiêu chí Desired Outcome và nhật ký thao tác (có nút sao chép để dán vào Feedback Note). Đóng bảng khi tester thao tác.</p>
+    <p class="muted">Dữ liệu hư cấu, không dùng thông tin thật. Không có backend, đăng nhập hay API LLM; mọi câu trả lời của AI là canned. Trạng thái chỉ nằm trong trang, tải lại trang cũng là reset.</p>
+  </div>
+</div>
+</body>
+</html>

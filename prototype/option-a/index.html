@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bản A — Prototype Case 5</title>
+<link rel="stylesheet" href="../shared/styles.css">
+</head>
+<body>
+<noscript>Prototype cần bật JavaScript.</noscript>
+<script src="../shared/data.js"></script>
+<script src="../shared/common.js"></script>
+<script>
+/* Option A — AI tự cập nhật (autonomy cao).
+   Lúc 21:00 AI đã tự áp dụng thay đổi từ nguồn mới hơn; người dùng xem nhật ký và hoàn tác nếu sai. */
+(function () {
+  const P = window.PROTO;
+
+  /* Mỗi thay đổi có apply/revert để hoàn tác riêng từng dòng. */
+  const CHANGES = [
+    { id: 'a1', label: 'Hạn nộp báo cáo ca lâm sàng', from: 'Thứ Sáu 11/12', to: 'Thứ Hai 14/12', old: 'D1', neu: 'D2', cert: 'source',
+      apply: (S) => { S.tasks.T1.date = '2026-12-14'; S.tasks.T1.aiEdited = true; addSrc(S.tasks.T1, 'D2'); },
+      revert: (S) => { S.tasks.T1.date = '2026-12-11'; } },
+    { id: 'a2', label: 'Yêu cầu của báo cáo', from: '', to: '+ Bổ sung phần biện luận cận lâm sàng', neu: 'D2', cert: 'source',
+      apply: (S) => { const t = S.tasks.T1; if (!t.details.includes(REQ)) { if (t.addedFrom == null) t.addedFrom = t.details.length; t.details.push(REQ); } t.aiEdited = true; addSrc(t, 'D2'); },
+      revert: (S) => { const t = S.tasks.T1; t.details = t.details.filter((d) => d !== REQ); } },
+    { id: 'a3', label: 'Giờ bay SGN → HAN · Thứ Năm 10/12', from: '07:00', to: '13:00', old: 'D3', neu: 'D4', cert: 'source',
+      apply: (S) => { S.tasks.T2.time = '13:00'; S.tasks.T2.aiEdited = true; addSrc(S.tasks.T2, 'D4'); },
+      revert: (S) => { S.tasks.T2.time = '07:00'; } },
+    { id: 'a4', label: 'Báo thức dậy ra sân bay', from: '04:30', to: '10:30', cert: 'inferred',
+      why: 'AI suy ra: giữ khoảng cách 2 giờ 30 trước giờ bay như báo thức cũ.',
+      apply: (S) => { const r = S.reminders.R1; r.time = '10:30'; r.certainty = 'inferred'; r.aiEdited = true; r.active = true; },
+      revert: (S) => { const r = S.reminders.R1; r.time = '04:30'; r.certainty = 'source'; } }
+  ];
+  const REQ = 'Bổ sung phần biện luận cận lâm sàng';
+  function addSrc(t, id) { if (!t.sources.includes(id)) t.sources.push(id); }
+  const byId = (id) => CHANGES.find((c) => c.id === id);
+
+  function changeRow(c) {
+    const undone = P.state.x.undone[c.id];
+    const diff = c.from ? '<s>' + P.esc(c.from) + '</s> → <b>' + P.esc(c.to) + '</b>' : '<b>' + P.esc(c.to) + '</b>';
+    return '<div class="change' + (undone ? ' undone' : '') + '"><div class="lbl">' + P.esc(c.label) + '</div><div class="diff">' + diff + '</div>' +
+      '<div class="row-end"><div class="chips">' + P.certChip(c.cert) + (c.old ? P.srcChip(c.old, 'Cũ:') : '') + (c.neu ? P.srcChip(c.neu, 'Mới:') : '') + '</div>' +
+      '<button class="btn ' + (undone ? '' : 'ghost') + '" data-action="a-undo" data-id="' + c.id + '">' + (undone ? 'Làm lại' : 'Hoàn tác') + '</button></div>' +
+      (c.why ? '<div class="why">' + P.esc(c.why) + '</div>' : '') + (undone ? '<div class="muted small">Đã hoàn tác — giữ giá trị cũ.</div>' : '') + '</div>';
+  }
+
+  function reviewRow(id) {
+    const t = P.state.tasks[id];
+    const status = t.reviewed
+      ? '<span class="chip t-done">' + (t.keptNote ? P.esc(t.keptNote) : 'Đã sửa: ' + t.time) + '</span>'
+      : '<button class="btn" data-action="edit-task" data-id="' + id + '">Sửa giờ</button><button class="btn" data-action="keep-task" data-id="' + id + '">Giữ nguyên</button>';
+    return '<div class="related"><div class="rrow"><span class="grow"><b>' + t.time + '</b> ' + P.esc(t.title) + '</span>' + status + '</div>' +
+      '<div class="chips">' + P.certChip('source') + P.srcChip('D3') + '</div></div>';
+  }
+
+  P.actions['a-undo'] = (el) => {
+    const c = byId(el.dataset.id), S = P.state;
+    if (S.x.undone[c.id]) { c.apply(S); S.x.undone[c.id] = false; P.log('ai-redo', c.id + ' ' + c.label); }
+    else { c.revert(S); S.x.undone[c.id] = true; P.log('ai-undo', c.id + ' ' + c.label); }
+    P.render();
+  };
+  P.actions['a-undo-all'] = () => {
+    const S = P.state;
+    CHANGES.forEach((c) => { if (!S.x.undone[c.id]) { c.revert(S); S.x.undone[c.id] = true; } });
+    P.log('ai-undo', 'Hoàn tác tất cả'); P.render();
+  };
+
+  P.init({
+    id: 'A',
+    screen3Back: 2,
+    onFresh: (S) => {
+      S.x.undone = {};
+      CHANGES.forEach((c) => c.apply(S));
+      S.tasks.T3.needsReview = true; S.tasks.T4.needsReview = true;
+    },
+    homeBanner: () => '<button class="notif" data-action="goto" data-screen="2"><b>🔔 Báo cáo tối nay đã sẵn sàng</b>' +
+      '<span>Đã tự cập nhật 4 thay đổi · 3 mục cần bạn xem</span></button>',
+    homeButtons: () => '<button class="btn block" data-action="goto" data-screen="3">Xem việc mấy ngày tới</button>',
+    screen2: () => {
+      const S = P.state, active = CHANGES.filter((c) => !S.x.undone[c.id]).length;
+      return P.head('Báo cáo tối nay', 'Thứ Tư 09/12 · 21:00', 1) +
+        '<div class="card okc"><h3>✅ Đã tự cập nhật ' + active + ' thay đổi</h3>' +
+        '<p class="muted">Tin nhắn và email mới hơn khác với ảnh và ghi chú cũ, nên mình đã sửa theo nguồn mới hơn.</p>' +
+        CHANGES.map(changeRow).join('') +
+        '<div class="btns"><button class="btn ghost" data-action="a-undo-all">Hoàn tác tất cả</button></div></div>' +
+        '<div class="card warn"><h3>⚠️ 2 mục cần bạn xem lại</h3><p>Giờ bay đã đổi. Mình không thấy nguồn nào cho biết giờ mới của các mục này, nên không tự sửa.</p>' +
+        reviewRow('T3') + reviewRow('T4') + '</div>' +
+        P.dueQuestion('T5') +
+        '<button class="btn primary block" data-action="goto" data-screen="3">Xem việc mấy ngày tới</button>' +
+        '<p class="muted small pad">1 ảnh không phải việc đã được bỏ qua: ' + P.srcChip('D6') + '</p>';
+    }
+  });
+})();
+</script>
+</body>
+</html>
