@@ -1,7 +1,7 @@
 # Phân tích Insight và Định hướng giải pháp — Case 5
 > Trạng thái: HOÀN THIỆN — bản phân tích chi tiết; nguồn chính là [Insight & Problem — bản chốt](day19-insight-problem-final.md).
 
-**Trạng thái đồng bộ:** [Insight & Problem — bản chốt](day19-insight-problem-final.md) là nguồn chính cho insight, Hypothesis Problem và ẩn số ngày 19; nếu có chỗ lệch thì lấy bản chốt làm chuẩn. Bản chốt đang chờ hai thành viên xác nhận; Gate 1 chưa PASS. Các hướng giải pháp ở mục 7–9 là tư liệu thảo luận; bản nháp option nằm trong [Three-option Design Sheet](three-option-design-sheet.md#3-three-solution-options).
+**Trạng thái đồng bộ:** [Insight & Problem](day19-insight-problem-final.md) là nguồn chính cho insight, Hypothesis Problem và ẩn số ngày 19. Người dùng xác nhận nhóm đã thống nhất và đối chiếu thủ công; Gate 1 PASS. Các hướng giải pháp ở mục 7–9 là tư liệu thảo luận; baseline option nằm trong [Three-option Design Sheet](three-option-design-sheet.md#3-three-solution-options).
 
 Nguồn evidence: transcript phỏng vấn P01 và P02 ngày 01/12/2026 trong [repository ngày 17](https://github.com/Dunnguyn/K5-Track1-Day17-NguyenThiThuyDung). Các mốc thời gian như (02:31) là mốc trong transcript tương ứng.
 
@@ -11,7 +11,7 @@ Quy ước trong tài liệu:
 - **[Suy luận]**: diễn giải từ evidence, chưa được kiểm chứng.
 - **[Ý tưởng nhóm]**: đề xuất giải pháp của nhóm, không phải yêu cầu của người dùng.
 
-Mẫu chỉ có 2 người tham gia. Transcript Whisper cần đối chiếu với bản ghi âm. Không giả thuyết nào trong tài liệu này được coi là đã validated.
+Mẫu chỉ có 2 người tham gia. Nhóm đã đối chiếu
 
 ---
 

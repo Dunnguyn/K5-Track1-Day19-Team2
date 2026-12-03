@@ -10,4 +10,4 @@ Nguồn: [repository ngày 17](https://github.com/Dunnguyn/K5-Track1-Day17-Nguye
 | Tóm tắt evidence | [day17-insight-summary.md](../day17-insight-summary.md) | Đã tổng hợp |
 | Giả thuyết ngày 17 | [day17-hypothesis-problem.md](../day17-hypothesis-problem.md) | Đã tổng hợp |
 
-**Giới hạn:** Transcript do Whisper tạo, có thể có lỗi nhận dạng; chỉ có 2 người tham gia nên không đủ khái quát.
+**Giới hạn:** Transcript do Whisper tạo, có thể có lỗi nhận dạng; chỉ có 2 người tham gia nên không đủ khái quát. Nhóm xác nhận đã đối chiếu thủ công nguồn phỏng vấn; xem [bản chốt](../../day19-insight-problem-final.md#8-xác-nhận-của-nhóm).

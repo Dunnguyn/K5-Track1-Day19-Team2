@@ -32,7 +32,7 @@ Nguồn chính cho insight và Hypothesis Problem: [Insight & Problem — bản 
 | Barrier | Phải tự nhớ mục cần sửa, tự đối chiếu với nguồn khác hoặc hỏi người khác; nhắc việc nằm tách khỏi ghi chú. |
 | Consequence | Tốn thời gian (P01 khoảng 15 phút chờ, P02 10–15 phút cập nhật); để lại thông tin hoặc nhắc việc cũ (P02). Chưa ghi nhận trễ hạn. |
 
-**Still Unproven:** Tần suất, mức độ ảnh hưởng, nguyên nhân trong các bối cảnh khác và hiệu quả của giải pháp chưa được chứng minh. Phần cập nhật mục liên quan chỉ dựa trên P02. Transcript Whisper cần đối chiếu với bản ghi âm. Gate 1 chưa PASS cho tới khi hai thành viên xác nhận giả thuyết.
+**Still Unproven:** Tần suất, mức độ ảnh hưởng, nguyên nhân trong các bối cảnh khác và hiệu quả của giải pháp chưa được chứng minh. Phần cập nhật mục liên quan chỉ dựa trên P02. Nhóm xác nhận đã đối chiếu thủ công nguồn phỏng vấn và thống nhất insight, giả thuyết; Gate 1 đã đáp ứng điều kiện nội dung; còn cần hoàn tất xác nhận ẩn số và đồng bộ trạng thái tài liệu. Các giới hạn bằng chứng vẫn áp dụng.
 
 Nguồn: [danh mục bằng chứng](evidence/README.md).
 

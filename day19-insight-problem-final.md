@@ -14,7 +14,7 @@ Quy ước: **[Evidence]** là lời người tham gia kể trong phỏng vấn,
 | [Day 19 Insight Analysis](day19-insight-analysis.md) — bản Dung chỉnh | 51d90bd | Cách diễn đạt thận trọng cho Insight 1, 2, 3, H1c và mục 5 |
 | Rà soát của Claude Code (02/12) | chưa commit | Đổi điểm tựa sang Insight 2, thêm mốc 02:19, tách hai gốc của Insight 2, bản nháp ba option |
 
-**Giới hạn chung:** Chỉ có 2 người tham gia. Transcript do Whisper tạo, chưa đối chiếu với bản ghi âm (ví dụ "cái ảnh một bài" ở P01 03:17 có thể là lỗi nhận dạng). Không insight nào trong file này được coi là đã validated.
+**Giới hạn chung:** Chỉ có 2 người tham gia. Theo xác nhận của người dùng, nhóm đã đối chiếu thủ công nguồn phỏng vấn. 
 
 ## 2. Hai câu chuyện gốc
 
@@ -41,7 +41,7 @@ Giữ nguyên số thứ tự như trong [bản phân tích](day19-insight-analy
 - [Evidence] P02 đặt nhắc việc (báo thức) tách khỏi ghi chú (02:19).
 - **Mức độ chắc chắn:**
   - Hành vi "phải kiểm tra lại" xuất hiện ở **cả hai người**.
-  - Nguyên nhân **khác nhau**. Ở P01, thay đổi đến bằng lời từ bác sĩ, không nằm trong nguồn nào đã lưu. Ở P02, thay đổi có trong email nhưng ghi chú và báo thức không được sửa theo.
+  - Bối cảnh **khác nhau**. P01 không chắc yêu cầu có thay đổi sau lời nhắc của bác sĩ; transcript chưa xác nhận nội dung thực sự thay đổi hay có nằm trong nguồn khác. P02 đối chiếu email sau khi đổi chuyến và còn báo thức cũ.
   - Phần "sửa các mục liên quan và để sót nhắc việc cũ" **chỉ có ở P02**.
   - Không kết luận hai người gặp cùng một vấn đề cập nhật.
 
@@ -101,7 +101,7 @@ Giữ nguyên số thứ tự như trong [bản phân tích](day19-insight-analy
 | Nhắc việc gắn với việc | |
 | Có điểm phục hồi và nút Reset | |
 
-**Bản nháp ba option, dữ liệu mẫu D1–D6, nhiệm vụ test và 5 tiêu chí thành công** nằm ở [Three-option Design Sheet, mục 3–11](three-option-design-sheet.md#3-three-solution-options). Các phần này đã viết xong và **chờ nhóm duyệt** cùng file này. Câu nhiệm vụ test:
+**Ba option, dữ liệu mẫu D1–D6, nhiệm vụ test và 5 tiêu chí thành công** nằm ở [Three-option Design Sheet, mục 3–11](three-option-design-sheet.md#3-three-solution-options). Nhóm đang thiết kế prototype; baseline các option chờ nhóm xác nhận. Câu nhiệm vụ test:
 
 > "Hãy chuẩn bị cho mấy ngày tới: biết chắc mình phải làm gì, hạn và giờ nào là đúng, và nhắc việc của mình đã đúng chưa."
 
@@ -120,7 +120,7 @@ Giữ nguyên số thứ tự như trong [bản phân tích](day19-insight-analy
 
 ## 8. Xác nhận của nhóm
 
-Điều kiện để chuyển sang vẽ prototype:
+Người dùng xác nhận nhóm đã thống nhất insight và Hypothesis Problem, đồng thời đã đối chiếu thủ công. Nhóm đang tiến hành thiết kế prototype; baseline các option vẫn theo trạng thái xác nhận trong Design Sheet.
 
 - [x] Mọi trích dẫn và mốc thời gian đã đối chiếu với transcript c8ebcd8.
 - [x] Có bằng chứng trái chiều và giới hạn cho từng insight.
@@ -130,4 +130,4 @@ Giữ nguyên số thứ tự như trong [bản phân tích](day19-insight-analy
 - [x] Nguyễn Tuấn Bách xác nhận insight và Hypothesis Problem.
 - [x] Nhóm duyệt bản nháp ba option trong design sheet.
 
-**Still Unproven:** tần suất, mức độ ảnh hưởng, nguyên nhân trong bối cảnh khác, hiệu quả của giải pháp. Transcript chưa đối chiếu bản ghi âm. Phần cập nhật mục liên quan chỉ dựa trên P02.
+**Still Unproven:** tần suất, mức độ ảnh hưởng, nguyên nhân trong bối cảnh khác, hiệu quả của giải pháp. Phần cập nhật mục liên quan chỉ dựa trên P02.
