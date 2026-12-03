@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Gom Việc — Chọn bản MVP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .chooser { max-width: 1080px; margin: 0 auto; padding: 20px 24px 64px; display: flex; flex-direction: column; gap: 22px; }
+  .top { display: flex; align-items: center; gap: 10px; }
+  .top .brand { padding: 0; }
+  .top .brand:hover { background: none; }
+  .hero h1 { font-size: clamp(26px, 4vw, 34px); font-weight: 700; letter-spacing: -.02em; line-height: 1.2; }
+  .hero p { color: var(--muted-fg); font-size: 15px; max-width: 720px; margin-top: 8px; }
+  .variant { display: flex; flex-direction: column; gap: 10px; text-decoration: none; color: inherit; padding: 18px; transition: background .15s; }
+  .variant:hover { background: color-mix(in oklab, var(--beige) 45%, white); }
+  .variant .tag { width: 34px; height: 34px; border-radius: 9px; background: var(--foreground); color: #fff; font-weight: 700; display: grid; place-items: center; }
+  .variant h2 { font-size: 17px; font-weight: 650; }
+  .variant p { font-size: 13.5px; color: var(--muted-fg); }
+  .variant .go { margin-top: auto; font-weight: 600; font-size: 13.5px; display: flex; align-items: center; gap: 6px; }
+  .flow { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 5px; font-size: 13px; }
+  .flow li { display: flex; gap: 8px; }
+  .flow li span.w { width: 52px; flex: none; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: var(--muted-fg); padding-top: 2px; }
+  .ins-mini h3 { font-size: 14.5px; font-weight: 600; margin-top: 8px; }
+  .ins-mini p { font-size: 13px; color: var(--muted-fg); margin-top: 4px; }
+</style>
+</head>
+<body>
+<div class="chooser" id="root"></div>
+<script src="story.js"></script>
+<script>
+(function () {
+  const S = window.GomStory, ic = S.icon;
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const WHO = { A: ["AI", "AI", "Bạn", "Bạn"], B: ["AI", "AI", "Bạn", "AI"], C: ["Bạn", "Trợ lý", "Trợ lý", "Bạn"] };
+  const variant = (k) => {
+    const m = S.MODES[k];
+    return '<a class="card variant" href="' + k.toLowerCase() + '.html">' +
+      '<div class="row"><span class="tag">' + k + '</span><span class="badge t-beige">Tự chủ: ' + m.levelText + "</span></div>" +
+      "<h2>" + esc(m.name) + "</h2><p>" + esc(m.short) + ".</p>" +
+      '<div class="meter">' + [1, 2, 3].map((i) => '<span class="' + (i <= m.level ? "on" : "") + '"></span>').join("") + "</div>" +
+      '<ol class="flow">' + m.steps.map((s, i) => '<li><span class="w">' + WHO[k][i] + "</span><span>" + esc(s) + "</span></li>").join("") + "</ol>" +
+      '<p><b style="color:var(--foreground)">Câu cần trả lời:</b> ' + esc(m.question) + "</p>" +
+      '<span class="go">Mở bản ' + k + " " + ic("arrow") + "</span></a>";
+  };
+  const ins = S.INSIGHTS.map((it) => '<div class="card ins-mini"><div class="card-body">' +
+    '<span class="badge ' + (it.id === "I2" ? "t-dark" : "t-beige") + '">' + esc(it.tag) + "</span><h3>" + esc(it.title) + "</h3><p>" + esc(it.quotes[0].who + " · " + it.quotes[0].at + ": " + it.quotes[0].text) + "</p></div></div>").join("");
+  const src = S.TIMELINE.map((r) => "<tr><td><b>" + r.when + "</b></td><td>" + r.id + "</td><td>" + esc(r.what) + "</td><td>" + r.from + "</td><td>" + esc(r.role) + "</td></tr>").join("");
+
+  document.getElementById("root").innerHTML =
+    '<header class="top"><a class="brand" href="index.html"><span class="brand-mark">' + ic("logo") + "</span><span><b>Gom Việc</b><small>Case 5 · Gom việc từ ghi chú</small></span></a>" +
+    '<span class="date-chip">MVP · 3 bản trải nghiệm</span></header>' +
+    '<div class="hero"><h1>Thông tin đã lưu thay đổi — AI nên làm gì?</h1>' +
+    "<p>" + esc(S.PERSONA.who) + " " + esc(S.PERSONA.habit) + " " + esc(S.PERSONA.now) + "</p></div>" +
+    '<div class="notice info big"><b class="t">Nhiệm vụ chung cho cả ba bản</b><p>“' + esc(S.PERSONA.task) + "”</p></div>" +
+    '<div class="section-title">Chọn bản để trải nghiệm · cùng dữ liệu, chỉ khác mức tự chủ của AI</div>' +
+    '<div class="grid-3">' + variant("A") + variant("B") + variant("C") + "</div>" +
+    '<div class="section-title">Insight phía sau</div>' +
+    '<div class="grid-3">' + ins + "</div>" +
+    '<section class="card"><header class="card-head"><div><h2>Dữ liệu mẫu đến từ đâu</h2><div class="sub">Sáu nguồn D1–D6 dựng lại các đoạn trong phỏng vấn P01, P02</div></div>' +
+    '<a class="btn sm" href="a.html#story">Xem đầy đủ insight</a></header><div class="card-body"><div class="table-wrap"><table class="t"><thead><tr><th>Lưu lúc</th><th>Mã</th><th>Nội dung</th><th>Từ</th><th>Vai trò</th></tr></thead><tbody>' + src + "</tbody></table></div></div></section>" +
+    '<p class="foot">Không đăng nhập · Không backend · Dữ liệu hư cấu, trạng thái lưu trên máy bạn. Khi cho người thử dùng, thêm <b>?test</b> vào địa chỉ (ví dụ a.html?test) để ẩn phần insight.</p>';
+})();
+</script>
+</body>
+</html>

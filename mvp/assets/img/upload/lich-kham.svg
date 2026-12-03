@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Ảnh chụp tờ thông báo: Lịch khám sức khỏe sinh viên Thứ Hai 14/12, 07:30 tại Phòng Y tế">
+  <defs>
+    <linearGradient id="desk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8d7b68"/><stop offset="1" stop-color="#5f5144"/></linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#desk)"/>
+  <g transform="rotate(-4 300 225)">
+    <rect x="80" y="50" width="440" height="350" fill="#000" opacity=".2" transform="translate(6 8)"/>
+    <rect x="80" y="50" width="440" height="350" fill="#f7f9f4"/>
+    <rect x="80" y="50" width="12" height="350" fill="#2f8f5b"/>
+    <g font-family="Arial,Helvetica,sans-serif" fill="#1e2b22">
+      <text x="300" y="112" font-size="23" font-weight="700" text-anchor="middle">LỊCH KHÁM SỨC KHỎE SINH VIÊN</text>
+      <text x="120" y="176" font-size="21">Thứ Hai 14/12, <tspan font-weight="700" fill="#2f8f5b">07:30</tspan> tại Phòng Y tế</text>
+      <text x="120" y="228" font-size="17">Nhịn ăn sáng trước khi lấy máu.</text>
+      <text x="120" y="268" font-size="15" fill="#5b6a60">Mang thẻ sinh viên và sổ khám sức khỏe.</text>
+      <path d="M120 330 h300" stroke="#c9d3cb" stroke-dasharray="6 6"/>
+    </g>
+  </g>
+</svg>

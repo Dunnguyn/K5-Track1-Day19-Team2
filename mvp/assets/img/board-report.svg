@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Ảnh chụp bảng viết tay: Báo cáo ca lâm sàng, nộp Thứ Sáu 11/12">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d9dcd6"/><stop offset="1" stop-color="#9ea39a"/>
+    </linearGradient>
+    <linearGradient id="board" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbfbf8"/><stop offset="0.6" stop-color="#eeefea"/><stop offset="1" stop-color="#dfe1db"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <g transform="rotate(-3 300 225)">
+    <rect x="40" y="35" width="520" height="380" rx="6" fill="#8a8f86"/>
+    <rect x="52" y="47" width="496" height="356" fill="url(#board)"/>
+    <ellipse cx="420" cy="120" rx="140" ry="50" fill="#fff" opacity="0.55"/>
+    <g font-family="'Segoe Print','Comic Sans MS','Bradley Hand',cursive" fill="#1f3c88">
+      <text x="80" y="100" font-size="32" font-weight="700">BÁO CÁO CA LÂM SÀNG</text>
+      <text x="80" y="143" font-size="22">Nhóm 3 – 1 ca bệnh tự chọn</text>
+      <text x="95" y="187" font-size="21">- Bệnh sử, khám lâm sàng</text>
+      <text x="95" y="224" font-size="21">- Cận lâm sàng</text>
+      <text x="95" y="261" font-size="21">- Chẩn đoán, hướng điều trị</text>
+    </g>
+    <g font-family="'Segoe Print','Comic Sans MS','Bradley Hand',cursive" fill="#b3261e">
+      <text x="80" y="332" font-size="28" font-weight="700">NỘP: Thứ Sáu 11/12</text>
+      <path d="M78 343 q140 12 290 -2" stroke="#b3261e" stroke-width="3" fill="none"/>
+    </g>
+  </g>
+</svg>

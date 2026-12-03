@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Ảnh chụp thực đơn căn tin">
+  <rect width="600" height="450" fill="#5b4636"/>
+  <rect x="90" y="40" width="420" height="370" rx="10" fill="#203a2c"/>
+  <g font-family="'Segoe Print','Comic Sans MS',cursive" fill="#f5f1e6">
+    <text x="300" y="105" font-size="30" font-weight="700" text-anchor="middle">THỰC ĐƠN CĂNG TIN</text>
+    <text x="140" y="180" font-size="25">Cơm gà ........ 30k</text>
+    <text x="140" y="235" font-size="25">Bún bò ........ 35k</text>
+    <text x="140" y="290" font-size="25">Cơm chay ..... 25k</text>
+    <text x="140" y="345" font-size="25">Trà đá ......... 3k</text>
+  </g>
+</svg>
