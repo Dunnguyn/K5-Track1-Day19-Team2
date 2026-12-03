@@ -8,11 +8,11 @@ Case 5 — Ghi chú: Gom việc từ ghi chú (AI Notes). Xem [thành viên và 
 
 | Thành tố | Nội dung |
 | --- | --- |
-| Situation | TBD |
-| User | TBD |
-| Job | TBD |
-| Barrier | TBD |
-| Consequence | TBD |
+| Situation | Thông tin của một việc đã ghi thay đổi hoặc người dùng không chắc nó còn đúng. |
+| User | Người đang theo dõi nhiều việc học hoặc công việc. |
+| Job | Kiểm tra thông tin nào đúng và cập nhật thông tin đó cùng các mục liên quan (hạn, lịch, nhắc việc). |
+| Barrier | Phải tự nhớ những mục cần sửa và tự đối chiếu với nguồn khác hoặc hỏi người khác. |
+| Consequence | Tốn thời gian cập nhật và có thể để lại thông tin hoặc nhắc việc cũ. |
 
 Chi tiết và nguồn: [Three-option Design Sheet](three-option-design-sheet.md).
 
