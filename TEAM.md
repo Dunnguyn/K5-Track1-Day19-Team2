@@ -1,4 +1,5 @@
 # Team2
+> Trạng thái: HOÀN THIỆN
 
 - Case: Case 5 — Ghi chú: Gom việc từ ghi chú (AI Notes).
 - Hình thức: Nhóm 2 thành viên.
@@ -13,15 +14,15 @@
 
 | Nhiệm vụ | Thành viên |
 | --- | --- |
-| Evidence Continuity | TBD |
-| Hypothesis Problem | TBD |
-| Comparison Contract | TBD |
-| Human–AI Decision Table | TBD |
-| Common Context & Data Fixture | TBD |
-| Prototype A | TBD |
-| Prototype B | TBD |
-| Prototype C | TBD |
-| Test Script | TBD |
-| Điều phối kiểm thử | TBD |
-| Group Feedback Synthesis | TBD |
-| Hoàn thiện báo cáo | TBD |
+| Evidence Continuity | Nguyễn Thị Thùy Dung |
+| Hypothesis Problem | Nguyễn Thị Thùy Dung |
+| Comparison Contract | Nguyễn Thị Thùy Dung |
+| Human–AI Decision Table | Nguyễn Tuấn Bách |
+| Common Context & Data Fixture | Nguyễn Tuấn Bách |
+| Prototype A | Nguyễn Tuấn Bách |
+| Prototype B | Nguyễn Tuấn Bách |
+| Prototype C | Nguyễn Tuấn Bách |
+| Test Script | Cả hai thành viên |
+| Điều phối kiểm thử | Dung (VuDinhDang), Bách (VuNhatMinh) |
+| Group Feedback Synthesis | Cả hai thành viên |
+| Hoàn thiện báo cáo | Cả hai thành viên |

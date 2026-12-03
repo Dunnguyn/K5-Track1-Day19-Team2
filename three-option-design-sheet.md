@@ -1,4 +1,5 @@
-﻿# Three-option Design Sheet
+# Three-option Design Sheet
+> Trạng thái: FINAL — giả thuyết đã chốt, ba option đã được nhóm duyệt và build thành MVP.
 
 Nguồn chính cho insight và Hypothesis Problem: [Insight & Problem — bản chốt](day19-insight-problem-final.md); mục 1 dưới đây là bản tóm tắt. Phân tích chi tiết: [Day 19 Insight Analysis](day19-insight-analysis.md). Mốc thời gian như (03:17) là mốc trong [transcript P01/P02](https://github.com/Dunnguyn/K5-Track1-Day17-NguyenThiThuyDung/blob/c8ebcd8cef97d74320b9c7e0db30564e69585755/interview/2A202603552-transcript.md).
 
@@ -18,7 +19,7 @@ Nguồn chính cho insight và Hypothesis Problem: [Insight & Problem — bản 
   - Vì vậy phần "phát hiện thay đổi và cập nhật mục liên quan" hiện chỉ dựa trên **một người** (P02).
 - **Bằng chứng trái chiều:** P02 tìm ghi chú đã ghim trong vài giây và nói hậu quả *"không có gì nghiêm trọng lắm"* (03:48). P01 nói ghi mới trong ngày thường tìm nhanh (04:47) và vẫn nộp đúng hạn (04:01). Không gộp thời gian cập nhật của P02 vào thời gian tìm kiếm.
 - **Hypothesis Problem ngày 17:** Người có nhiều việc học hoặc công việc cần theo dõi, khi ghi lại việc cần làm trong lúc bận, có thể lưu thông tin ở nhiều nơi và gặp khó khăn khi tìm lại hoặc theo dõi các việc đó. Điều này có thể khiến họ tốn thời gian kiểm tra lại, bỏ sót việc hoặc không nắm rõ thời hạn.
-- **Hypothesis Problem khóa ngày 19 — ĐÃ ĐƯỢC NHÓM XÁC NHẬN ([bản chốt](day19-insight-problem-final.md#4-hypothesis-problem-đã-chốt)):** Khi thông tin của một việc đã ghi thay đổi hoặc người dùng không chắc nó còn đúng, người đang theo dõi nhiều việc học hoặc công việc có thể gặp khó khi kiểm tra và cập nhật thông tin đó cùng các mục liên quan (hạn, lịch, nhắc việc), bởi vì họ phải tự nhớ những mục cần sửa và tự đối chiếu với nguồn khác hoặc hỏi người khác, dẫn đến tốn thời gian cập nhật và có thể để lại thông tin hoặc nhắc việc cũ.
+- **Hypothesis Problem khóa ngày 19 — FINAL, ĐÃ ĐƯỢC HAI THÀNH VIÊN XÁC NHẬN ([bản chốt](day19-insight-problem-final.md#4-hypothesis-problem-đã-chốt)):** Khi thông tin của một việc đã ghi thay đổi hoặc người dùng không chắc nó còn đúng, người đang theo dõi nhiều việc học hoặc công việc có thể gặp khó khi kiểm tra và cập nhật thông tin đó cùng các mục liên quan (hạn, lịch, nhắc việc), bởi vì họ phải tự nhớ những mục cần sửa và tự đối chiếu với nguồn khác hoặc hỏi người khác, dẫn đến tốn thời gian cập nhật và có thể để lại thông tin hoặc nhắc việc cũ.
 - **Ẩn số chính cần kiểm chứng bằng prototype:** Khi đặt trong tình huống thông tin đã thay đổi, tester có nhận ra, kiểm tra và cập nhật đúng thông tin cùng các mục liên quan (hạn mới, giờ bay mới, báo thức cũ) không?
 - **Ẩn số phụ:** Khi AI đã gom việc và phát hiện thay đổi, tester có **dựa vào** kết quả của AI không, hay vẫn mở nguồn gốc để kiểm tra? Mức tự chủ nào của AI (A/B/C) giúp họ làm đúng mà không thấy phiền? Hai phiên không chứng minh hiệu quả phổ quát.
 - **Lý do lựa chọn phạm vi:** Insight 2 là insight duy nhất có hành vi xuất hiện ở cả hai người. Insight 1 (khó tìm ảnh) chỉ có ở P01, và P02 là phản chứng rõ. Insight 1 vẫn được giữ làm **bối cảnh**, vì dữ liệu được AI gom từ ảnh, tin nhắn và ghi chú đúng như Case 5. Insight 3 (nhanh, đơn giản, ít thiết lập) là **cân nhắc thiết kế**, chưa phải ràng buộc cứng: prototype không thêm bước lúc ghi, còn số bước lúc xem lại là biến cần đo (Option B).
@@ -55,6 +56,8 @@ Không tìm thấy Solution Parking Lot riêng trong repository ngày 17. Các �
 ## 3. Three Solution Options
 
 Ba option dùng chung bối cảnh, dữ liệu và giao diện cơ bản (mục 4), chỉ khác ở **mức tự chủ của AI khi phát hiện thay đổi** (mục 5).
+
+**Prototype cuối cùng: Option A — đã tái cấu trúc theo Next Change (xem [Group Feedback Synthesis](group-feedback-synthesis.md)).**
 
 ### Option A
 
@@ -219,8 +222,8 @@ Trang tĩnh, dữ liệu canned dùng chung ở `prototype/shared/`, không back
 
 ## 12. Quality Gate Checklist
 
-- [ ] Gate 1 — Evidence Continuity: đáp ứng các điều kiện nội dung của đề bài. *Nhóm đã xác nhận đối chiếu thủ công nguồn phỏng vấn, insight và Hypothesis Problem theo [bản chốt, mục 8](day19-insight-problem-final.md#8-xác-nhận-của-nhóm). Cần hoàn tất xác nhận ẩn số chính và cách quan sát, đồng thời đồng bộ trạng thái tài liệu trước khi đóng Gate 1. Baseline ba option vẫn chờ nhóm duyệt.*
-- [ ] Gate 2 — Meaningful Options: kiểm tra khác biệt có ý nghĩa và Comparison Contract. *Hiện trạng: đã có 70/30 và Distance Check; cần nhóm review.*
-- [ ] Gate 3 — Human Control: kiểm tra phân quyền, kiểm soát và phục hồi. *Hiện trạng: đã có Decision Table; cần kiểm tra lại trên prototype đã build.*
-
-
+- [x] Gate 1 — Evidence Continuity: đối chiếu nguồn ngày 17 và giả thuyết. *PASS — hai thành viên đã xác nhận ở [bản chốt, mục 8](day19-insight-problem-final.md#8-xác-nhận-của-nhóm).*
+- [x] Gate 2 — Meaningful Options: kiểm tra khác biệt có ý nghĩa và Comparison Contract. *PASS — đã có 70/30 và Distance Check, nhóm đã review.*
+- [x] Gate 3 — Human Control: kiểm tra phân quyền, kiểm soát và phục hồi. *PASS — Decision Table đã đối chiếu trên MVP đã build.*
+- [x] Gate 4 — Test-Ready: ba prototype truy cập được, có reset và điểm phục hồi. *PASS — xem [Prototype Link](prototype-link.md).*
+- [x] Gate 5 — Learning, Not Praise: hai Feedback Note độc lập, pattern/contrast, một Next Change, Still Unproven. *PASS — xem [Group Feedback Synthesis](group-feedback-synthesis.md).*

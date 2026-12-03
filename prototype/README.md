@@ -1,5 +1,5 @@
 # Prototype Skeleton
-> Trạng thái: DRAFT
+> Trạng thái: HOÀN THIỆN — MVP thực tế nằm trong [mvp/](../mvp/index.html).
 
 - Có 3 micro-prototype A/B/C.
 - Chung 70% context, content, data fixture và UI components.

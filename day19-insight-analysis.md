@@ -1,5 +1,5 @@
 # Phân tích Insight và Định hướng giải pháp — Case 5
-> Trạng thái: DRAFT
+> Trạng thái: HOÀN THIỆN — bản phân tích chi tiết; nguồn chính là [Insight & Problem — bản chốt](day19-insight-problem-final.md).
 
 **Trạng thái đồng bộ:** [Insight & Problem](day19-insight-problem-final.md) là nguồn chính cho insight, Hypothesis Problem và ẩn số ngày 19. Người dùng xác nhận nhóm đã thống nhất và đối chiếu thủ công; Gate 1 PASS. Các hướng giải pháp ở mục 7–9 là tư liệu thảo luận; baseline option nằm trong [Three-option Design Sheet](three-option-design-sheet.md#3-three-solution-options).
 
@@ -103,7 +103,7 @@ Giới hạn: P01 vẫn nộp đúng hạn (04:01); transcript không xác nhậ
 Bản chốt của mục này nằm ở [Insight & Problem — bản chốt](day19-insight-problem-final.md#3-ba-insight-đã-chốt).
 
 - **Insight làm điểm tựa:** Insight 2 — tìm lại được không đồng nghĩa việc kiểm tra và cập nhật thông tin liên quan khi có thay đổi là thuận tiện. Insight 1 là bối cảnh; Insight 3 là cân nhắc thiết kế.
-- **Hypothesis Problem ngày 19 — TEAM CONFIRMED:** Khi thông tin của một việc đã ghi thay đổi hoặc người dùng không chắc nó còn đúng, người đang theo dõi nhiều việc học hoặc công việc có thể gặp khó khi kiểm tra và cập nhật thông tin đó cùng các mục liên quan (hạn, lịch, nhắc việc), bởi vì họ phải tự nhớ những mục cần sửa và tự đối chiếu với nguồn khác hoặc hỏi người khác, dẫn đến tốn thời gian cập nhật và có thể để lại thông tin hoặc nhắc việc cũ.
+- **Hypothesis Problem ngày 19 — FINAL, đã được hai thành viên xác nhận:** Khi thông tin của một việc đã ghi thay đổi hoặc người dùng không chắc nó còn đúng, người đang theo dõi nhiều việc học hoặc công việc có thể gặp khó khi kiểm tra và cập nhật thông tin đó cùng các mục liên quan (hạn, lịch, nhắc việc), bởi vì họ phải tự nhớ những mục cần sửa và tự đối chiếu với nguồn khác hoặc hỏi người khác, dẫn đến tốn thời gian cập nhật và có thể để lại thông tin hoặc nhắc việc cũ.
 - **Ẩn số chính:** Khi được đặt trong tình huống thông tin thay đổi, tester có nhận biết, kiểm tra và quyết định cập nhật các mục liên quan với sự hỗ trợ của prototype như thế nào; họ có phát hiện và xử lý thông tin cũ không?
 - **Cân nhắc thiết kế chưa chốt:** Tính nhanh và đơn giản từ Insight 3 đáng kiểm tra; chưa đủ bằng chứng để áp đặt prototype không được thêm bất kỳ thao tác nào.
 - **Still Unproven:** Tần suất, mức ảnh hưởng, nguyên nhân ở các bối cảnh khác và hiệu quả giải pháp; hai phiên thử không chứng minh hiệu quả phổ quát. Các câu hỏi về độ tin cậy AI và tìm ảnh là câu hỏi phụ có thể xem xét, chưa thay thế ẩn số chính.

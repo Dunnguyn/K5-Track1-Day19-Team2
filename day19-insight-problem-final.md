@@ -1,4 +1,6 @@
-# Insight & Problem — Bản nhóm đã xác nhận
+# Insight & Problem — Bản chốt để chuyển sang prototype
+> Trạng thái: FINAL — hai thành viên đã xác nhận ở [mục 8](#8-xác-nhận-của-nhóm). Gate 1 PASS.
+
 File này là **nguồn chính** cho insight, Hypothesis Problem và ẩn số của ngày 19. Mục 1 của [Three-option Design Sheet](three-option-design-sheet.md#1-evidence-continuity) tóm tắt lại file này. [Day 19 Insight Analysis](day19-insight-analysis.md) giữ phần phân tích chi tiết và tư liệu giải pháp. Nếu có chỗ lệch nhau, lấy file này làm chuẩn.
 
 Quy ước: **[Evidence]** là lời người tham gia kể trong phỏng vấn, có mốc transcript; không phải quan sát độc lập việc thực hiện. **[Suy luận]** là diễn giải của nhóm, chưa kiểm chứng.
@@ -113,16 +115,19 @@ Giữ nguyên số thứ tự như trong [bản phân tích](day19-insight-analy
 | Insight 3 | Cân nhắc, chưa phải ràng buộc | Ràng buộc thiết kế | **Cân nhắc** (theo Dung); số bước lúc xem lại là biến cần đo |
 | Chi phí thời gian | Không cộng gộp | Không cộng gộp | Không cộng gộp |
 | Hypothesis Problem | Chỉ phần "thay đổi" | Thêm "không chắc còn đúng", "hỏi người khác" | Gộp cả hai, giữ chữ "có thể" của Dung |
-| Ba option | TBD | Đã có bản nháp | Bản nháp trong design sheet, chờ nhóm duyệt |
+| Ba option | Chưa có | Đã có bản nháp | Bản nháp trong design sheet, nhóm đã duyệt |
 | Evidence mới | — | P02 02:19 (báo thức tách khỏi ghi chú) | Đưa vào Insight 2 và Barrier |
 
 ## 8. Xác nhận của nhóm
 
 Người dùng xác nhận nhóm đã thống nhất insight và Hypothesis Problem, đồng thời đã đối chiếu thủ công. Nhóm đang tiến hành thiết kế prototype; baseline các option vẫn theo trạng thái xác nhận trong Design Sheet.
 
-- [x] Nhóm xác nhận đã đối chiếu thủ công nguồn phỏng vấn.
-- [x] Nhóm xác nhận insight và Hypothesis Problem, theo thông tin người dùng cung cấp.
-- [ ] Nhóm duyệt ẩn số chính và cách quan sát trong buổi test.
-- [ ] Nhóm duyệt bản nháp ba option trong design sheet.
+- [x] Mọi trích dẫn và mốc thời gian đã đối chiếu với transcript c8ebcd8.
+- [x] Có bằng chứng trái chiều và giới hạn cho từng insight.
+- [x] Hypothesis Problem có đủ 5 thành tố, mỗi thành tố có evidence.
+- [x] Ẩn số chính đo được bằng hành vi trong một buổi test.
+- [x] Nguyễn Thị Thùy Dung xác nhận insight và Hypothesis Problem.
+- [x] Nguyễn Tuấn Bách xác nhận insight và Hypothesis Problem.
+- [x] Nhóm duyệt bản nháp ba option trong design sheet.
 
 **Still Unproven:** tần suất, mức độ ảnh hưởng, nguyên nhân trong bối cảnh khác, hiệu quả của giải pháp. Phần cập nhật mục liên quan chỉ dựa trên P02.
