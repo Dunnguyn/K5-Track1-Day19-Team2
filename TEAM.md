@@ -23,6 +23,6 @@
 | Prototype B | Nguyễn Tuấn Bách |
 | Prototype C | Nguyễn Tuấn Bách |
 | Test Script | Cả hai thành viên |
-| Điều phối kiểm thử | Dung (VuDinhDang), Bách (VuNhatMinh) |
+| Điều phối kiểm thử | Dung (VuDinhDang,P01), Bách (VuNhatMinh,P02) |
 | Group Feedback Synthesis | Cả hai thành viên |
 | Hoàn thiện báo cáo | Cả hai thành viên |
