@@ -60,12 +60,3 @@ Xem [AI Support Log](ai-support-log.md).
 | Bằng chứng ngày 17 | [Danh mục](evidence/README.md) |
 | Tổng hợp | [Group Feedback Synthesis](group-feedback-synthesis.md) |
 | AI | [AI Support Log](ai-support-log.md) |
-
-### Pre-flight Checklist
-
-- [ ] Kiểm tra Evidence Continuity và Hypothesis Problem.
-- [ ] Hoàn thiện Comparison Contract và Human–AI Decision Table.
-- [ ] Kiểm tra ba prototype và quyền truy cập.
-- [ ] Thực hiện hai phiên độc lập, mỗi tester trải nghiệm A/B/C.
-- [ ] Hoàn thiện hai Feedback Notes và tổng hợp nhóm.
-- [ ] Đối chiếu đủ năm Quality Gates và các liên kết.
