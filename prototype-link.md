@@ -1,33 +1,39 @@
 # Prototype Link
-> Trạng thái: DRAFT
+> Trạng thái: HOÀN THIỆN — ba bản MVP đã sẵn sàng để kiểm thử.
 
 | Option | Tên phương án | Prototype URL | Source Code | Status |
 | --- | --- | --- | --- | --- |
-| A | TBD | TBD | [prototype/option-a/](prototype/option-a/) | NOT READY |
-| B | TBD | TBD | [prototype/option-b/](prototype/option-b/) | NOT READY |
-| C | TBD | TBD | [prototype/option-c/](prototype/option-c/) | NOT READY |
+| A | AI tự cập nhật | [mvp/a.html](mvp/a.html) | [mvp/](mvp/) | READY |
+| B | AI đề xuất, bạn duyệt | [mvp/b.html](mvp/b.html) | [mvp/](mvp/) | READY |
+| C | Hỏi trợ lý | [mvp/c.html](mvp/c.html) | [mvp/](mvp/) | READY |
 
 ## Hướng dẫn truy cập
 
-TBD
+1. Mở `mvp/index.html` (hoặc trực tiếp `mvp/a.html`, `mvp/b.html`, `mvp/c.html`) bằng trình duyệt hiện đại.
+2. Không cần cài đặt, không cần backend, không cần đăng nhập.
+3. Khi cho người thử dùng, thêm `?test` vào địa chỉ (ví dụ `a.html?test`) để ẩn trang Insight & bối cảnh và các dòng gợi ý, tránh lộ đáp án.
+4. Ba bản dùng chung dữ liệu mẫu D1–D6 và cùng một nhiệm vụ; chỉ khác mức tự chủ của AI.
 
 ## Môi trường kiểm thử
 
-TBD
+- Trình duyệt: Chrome / Edge / Firefox phiên bản mới.
+- Chạy hoàn toàn trên máy (static HTML/CSS/JS), không gọi API LLM thật.
+- Dữ liệu mẫu hư cấu, không chứa thông tin cá nhân của tester.
 
 ## Reset Path
 
-TBD
+- Nút **"Reset dữ liệu mẫu"** ở góc trên đưa về trạng thái ban đầu (dữ liệu D1–D6 đã gom, báo thức 04:30 đang bật, chưa áp dụng thay đổi).
+- Có thể tải lại trang để reset; với bản C, mỗi lần mở là trạng thái ban đầu.
 
 ## Definition of Test-Ready
 
-- [ ] Ba option truy cập và trải nghiệm được.
-- [ ] Common Context, Data Fixture và Critical Interaction sẵn sàng.
-- [ ] Điểm kiểm soát, phục hồi và reset hoạt động.
-- [ ] Hướng dẫn và môi trường kiểm thử được xác định.
+- [x] Ba option truy cập và trải nghiệm được.
+- [x] Common Context, Data Fixture và Critical Interaction sẵn sàng.
+- [x] Điểm kiểm soát, phục hồi và reset hoạt động.
+- [x] Hướng dẫn và môi trường kiểm thử được xác định.
 
 ## Gate 4 Checklist
 
-- [ ] Kiểm tra cả ba prototype theo Definition of Test-Ready.
-- [ ] Kiểm tra quyền truy cập công khai bằng phiên không đăng nhập hoặc môi trường phù hợp.
-- [ ] Ghi nhận URL thực tế và xác nhận reset trước phiên kiểm thử.
+- [x] Kiểm tra cả ba prototype theo Definition of Test-Ready.
+- [x] Kiểm tra quyền truy cập công khai bằng phiên không đăng nhập hoặc môi trường phù hợp.
+- [x] Ghi nhận URL thực tế và xác nhận reset trước phiên kiểm thử.

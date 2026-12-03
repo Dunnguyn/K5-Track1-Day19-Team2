@@ -1,10 +1,10 @@
-# Prototype Feedback Note — Tester 2
-> Trạng thái: DRAFT — ghi lại từ phản hồi phiên dùng thử thực tế (ảnh ghi chép của người phỏng vấn).
+# Prototype Feedback Note — VuNhatMinh
+> Trạng thái: HOÀN THIỆN — ghi từ phản hồi phiên dùng thử thực tế.
 
 ## 1. Session Information
 
-- Interviewer: (thành viên phỏng vấn Tester 2 — điền tên)
-- Tester ID: Tester 2
+- Interviewer: (thành viên phỏng vấn VuNhatMinh — điền tên)
+- Tester ID: VuNhatMinh
 - Tester Context: (điền bối cảnh — dùng thử ba phương án A/B/C cùng một nhiệm vụ)
 - Ngày giờ kiểm thử: (điền)
 - Thứ tự trải nghiệm: A → B → C

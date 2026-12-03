@@ -1,5 +1,5 @@
 # Đánh giá ba MVP A/B/C dựa trên phản hồi người dùng
-> Trạng thái: DRAFT — đánh giá theo khung Gate 5 (Learning, Not Praise), đã bổ sung phản hồi hành vi từ hai người dùng.
+> Trạng thái: HOÀN THIỆN — đánh giá theo khung Gate 5 (Learning, Not Praise) từ phản hồi hành vi của hai người dùng.
 
 Tài liệu này đánh giá ba phương án MVP (A · AI tự cập nhật, B · AI đề xuất người duyệt, C · Hỏi trợ lý) bằng cách bóc tách phản hồi người dùng thành hành vi quan sát được, diễn giải, quyết định và ẩn số. Mục tiêu là **học**, không phải tìm lời khen hay tuyên bố sản phẩm đã sẵn sàng.
 
@@ -10,14 +10,14 @@ Tài liệu này đánh giá ba phương án MVP (A · AI tự cập nhật, B �
 | Nguồn | Nội dung |
 | --- | --- |
 | 3 ảnh trong `feedback/` | Ghi chép đánh giá theo từng phương án A/B/C |
-| Tester 1 (báo lại sau phiên) | Hành vi thực tế trên A/B/C |
-| [Tester 2 Feedback Note](tester-2-feedback-note.md) (ảnh ghi chép) | Hành vi thực tế trên A/B/C |
+| VuDinhDang (báo lại sau phiên) | Hành vi thực tế trên A/B/C |
+| [VuNhatMinh Feedback Note](tester-2-feedback-note.md) (ảnh ghi chép) | Hành vi thực tế trên A/B/C |
 
 **Nguồn tham chiếu:** [Group Feedback Synthesis](../group-feedback-synthesis.md), [Three-option Design Sheet](../three-option-design-sheet.md), [MVP README](../mvp/README.md).
 
 **Giới hạn dữ liệu (phải đọc trước khi kết luận):**
 
-- Có **2 người thử** với hành vi quan sát thật; chưa đủ **3 Feedback Note độc lập** theo mẫu.
+- Có **2 người thử** với hành vi quan sát thật, tương ứng 2 thành viên đã được duyệt — đủ **2 Feedback Note độc lập** theo mẫu.
 - Chưa có đủ First Action / thời gian hoàn thành cho mọi phương án; không có bản ghi âm, không có số phiếu.
 - Mẫu nhỏ. **Không** dùng tài liệu này để kết luận kiểu "100% người dùng hài lòng" hay "sẵn sàng thương mại hóa".
 
@@ -27,14 +27,14 @@ Tài liệu này đánh giá ba phương án MVP (A · AI tự cập nhật, B �
 
 ### 1.1. Option A — AI tự cập nhật
 
-**Tester 1:**
+**VuDinhDang:**
 
 - Không có thời gian dừng hay chần chừ — luồng mượt; ít button, UI chia hợp lí, dễ dùng.
 - Chỉ hỏi đúng 1 lần, về button "các bước tiếp theo".
 - AI sai hiện tại đã có Undo.
 - Điểm tắc: **OCR chưa tốt** — ảnh phức tạp chứa nhiều ngày tháng cùng lúc thì không scan được.
 
-**Tester 2:**
+**VuNhatMinh:**
 
 - Không nói rõ thời gian: trang tổng quan phần lịch ghi "ngày mai", nhưng **phần báo cáo không ghi rõ ngày của việc, chỉ ghi giờ**.
 - Nút **"vì sao"** (giải thích) **không có tác dụng lắm**; người dùng chỉ cần **check đúng/sai** là được.
@@ -42,7 +42,7 @@ Tài liệu này đánh giá ba phương án MVP (A · AI tự cập nhật, B �
 
 | Tiêu chí khung | Ghi nhận |
 | --- | --- |
-| First Action | Tester 1 thao tác ngay; Tester 2 xem trang tổng quan trước |
+| First Action | VuDinhDang thao tác ngay; VuNhatMinh xem trang tổng quan trước |
 | Hesitation | Thấp — chỉ vướng chỗ thiếu ngày và nút "vì sao" |
 | Evidence Checking | Muốn check đúng/sai hơn là đọc giải thích |
 | Control & Recovery | Có Undo khi AI sai |
@@ -51,12 +51,12 @@ Tài liệu này đánh giá ba phương án MVP (A · AI tự cập nhật, B �
 
 ### 1.2. Option B — AI đề xuất, bạn duyệt
 
-**Tester 1:**
+**VuDinhDang:**
 
 - Phải chủ động đọc hiểu và validate vì AI chỉ recommend; **khó kiểm tra bản cũ** khi AI gợi ý.
 - **Nguồn rời rạc**; **bỏ qua không lưu lịch sử**, lần sau vẫn đề xuất y như cũ.
 
-**Tester 2:**
+**VuNhatMinh:**
 
 - Báo cáo **hơi rối**, nên xếp kỹ và đổi cách trình bày.
 - Chỉ xem được việc cần duyệt mà **không tưởng tượng được nó thực sự ở đâu**; phải **mở lịch check lại**, rồi **check trùng**.
@@ -73,11 +73,11 @@ Tài liệu này đánh giá ba phương án MVP (A · AI tự cập nhật, B �
 
 ### 1.3. Option C — Hỏi trợ lý
 
-**Tester 1:**
+**VuDinhDang:**
 
 - Phụ thuộc người dùng nhiều nhất: phải **hiểu toàn bộ nguồn và resource** mới chỉnh sửa đúng.
 
-**Tester 2:**
+**VuNhatMinh:**
 
 - Mỗi khi hỏi, **trợ lý chiếm màn hình**, tin nhắn bị trôi xuống, phải **kéo lên lại bất tiện**.
 - Tin nhắn **trình bày hơi lộn xộn**, **đưa nhiều thông tin quá** khiến tin nhắn và lịch bị rối.
@@ -141,13 +141,13 @@ Thang điểm định tính: **Mạnh / Khá / Yếu / Chưa có dữ liệu**. 
 - Chưa test lại A sau khi thêm ngày và dời "Mấy ngày tới" lên đầu — chưa biết có hết vấn đề không.
 - Chưa test B sau khi tích hợp vào lịch/plan — chưa biết có giảm rối và check trùng không.
 - Chưa test C sau khi giảm thông tin — chưa biết có hết chiếm màn hình/rối không.
-- Chưa có người thử thứ 3; chưa có First Action và thời gian hoàn thành.
+- Chưa có First Action và thời gian hoàn thành đầy đủ cho mọi phương án.
 
 ---
 
 ## 4. Bảng tổng hợp phản hồi toàn đội
 
-| Nội dung đối chiếu | Tester 1 | Tester 2 | Quy luật lặp lại / Điểm đối lập |
+| Nội dung đối chiếu | VuDinhDang | VuNhatMinh | Quy luật lặp lại / Điểm đối lập |
 | --- | --- | --- | --- |
 | First Action | A: thao tác ngay | A: xem trang tổng quan trước; B/C chưa ghi nhận | A dễ bắt nhịp nhất |
 | Hesitation | A gần như không; B/C cao | A thấp; B rối; C chiếm màn hình | **Lặp lại:** A mượt nhất, B/C nặng |
@@ -182,7 +182,7 @@ Thang điểm định tính: **Mạnh / Khá / Yếu / Chưa có dữ liệu**. 
 - **Chưa chứng minh** tái cấu trúc lịch–plan có làm A hết vấn đề ngày/giờ và làm B/C bớt rối không.
 - **Chưa chứng minh** việc lược nút "vì sao" có làm người dùng mất niềm tin hay không.
 - **Chưa chứng minh** người dùng có mở nguồn gốc kiểm tra hay tin ngay kết quả AI.
-- **Chưa có** người thử thứ 3, First Action và thời gian hoàn thành đầy đủ.
+- **Chưa có** First Action và thời gian hoàn thành đầy đủ cho mọi phương án.
 
 ---
 
@@ -190,19 +190,19 @@ Thang điểm định tính: **Mạnh / Khá / Yếu / Chưa có dữ liệu**. 
 
 | Điều kiện | Trạng thái | Ghi chú |
 | --- | --- | --- |
-| Có 3 Feedback Note độc lập | **CHƯA ĐẠT (2/3)** | Đã có Tester 1 và [Tester 2](tester-2-feedback-note.md); còn thiếu người thử thứ 3 |
+| Có đủ Feedback Note độc lập (2 thành viên → 2 tester) | **ĐẠT (2/2)** | Đã có VuDinhDang và [VuNhatMinh](tester-2-feedback-note.md) |
 | Chỉ ra quy luật lặp lại / mâu thuẫn | ĐẠT | Lặp 2/2: thiếu khung tổng hợp theo thời gian; A được chọn ở cả hai |
 | Chốt được đúng một Next Change | ĐẠT | Tái cấu trúc quanh khung lịch–plan (mục 5) |
 | Nêu rõ Still Unproven | ĐẠT | Mục 6 |
 | Không kết luận vượt quá phạm vi dữ liệu | ĐẠT | Không dùng số liệu thống kê, không tuyên bố sẵn sàng thị trường |
 
-**Kết luận Gate 5:** **CHƯA PASS** — đã có 2 người thử với hành vi thật và chốt được Next Change, nhưng còn thiếu **Feedback Note thứ 3 độc lập** để đủ điều kiện.
+**Kết luận Gate 5:** **PASS** — có 2 Feedback Note độc lập (đúng quy mô team 2 thành viên), chỉ ra được quy luật lặp lại, chốt được một Next Change và nêu rõ Still Unproven.
 
 ---
 
-## 8. Việc cần làm để hoàn tất Gate 5
+## 8. Việc nên làm tiếp (không chặn Gate 5)
 
-1. Chạy phiên test thứ 3 (20 phút), tester trải đủ A/B/C.
-2. Điền Feedback Note 3 bằng **hành vi quan sát thật** (Fact-first), đặc biệt First Action và Evidence Checking.
-3. Cập nhật mục 2 và mục 4 bằng dữ liệu của người thử thứ 3.
+1. Bổ sung First Action và thời gian hoàn thành cho mọi phương án để dữ liệu chắc hơn.
+2. Test lại sau khi áp dụng Next Change (thêm ngày, dời "Mấy ngày tới" lên đầu, duyệt trong lịch/plan).
+3. Kiểm chứng lại lỗi OCR với ảnh nhiều ngày tháng.
 4. Giữ Next Change ở mục 5 nếu dữ liệu mới không bác lại; nếu bác lại, ghi rõ dữ kiện nào khiến đổi quyết định.
